@@ -1,0 +1,58 @@
+#ask .ribbon70{display:flex;align-items:center;gap:8px;color:#31665d;letter-spacing:.09em;font-size:11px;font-weight:750;line-height:1.5;margin:2px 0 7px}
+#ask .ribbon70 i{background:#0f776e;border-radius:50%;height:8px;width:8px;box-shadow:0 0 0 3px #d6ece2}
+#ask h1{letter-spacing:-.038em;margin:0 0 3px;line-height:1.12}
+#ask .intro70{font-size:14px;line-height:1.45;margin:5px 0 18px;color:#476560}
+#ask #question{border:1px solid #c6ded4;border-top:4px solid #087663}
+#ask .health68{gap:8px;margin-bottom:12px}
+#ask .health68 small{font-size:12px;color:#3d5953;line-height:1.55}
+#ask .rag70{padding:clamp(16px,3vw,24px);overflow-wrap:anywhere;color:#133c39;background:#fffefa;border:1px solid #cee3d8;box-shadow:0 4px 16px #133c3909}
+#ask .rag70 h2{margin:12px 0 18px;line-height:1.15;color:#103f40;font-size:clamp(22px,3vw,28px);letter-spacing:-.03em}
+.mark70{display:flex;gap:9px;align-items:center;color:#36625e;font-size:13px;font-weight:600;flex-wrap:wrap}
+.mark70 span,.ref70 span{display:inline-flex;align-items:center;justify-content:center;background:#dff1e9;color:#075849;border-radius:6px;font-weight:720}
+.mark70 span{font-size:10px;letter-spacing:.1em;padding:5px 8px}
+.ref70{display:flex;align-items:flex-start;gap:9px;font-size:16px;line-height:1.45}
+.ref70 span{min-width:22px;height:22px;font-size:12px}
+#ask .quote70{padding-top:16px;border-top:1px solid #d9e5de;margin-top:10px}
+#ask .quote70 p{font-size:16px;line-height:1.64;margin:10px 0 7px;color:#173a37}
+.source70{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#ask .source70 a,#ask .source70 .link{display:inline-flex;align-items:center;min-height:42px;padding:0;line-height:1.35;font-weight:650;text-underline-offset:4px;font-size:14px;color:#066856}
+.more70,.local70{margin:12px 0;display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+#ask .more70 small,#ask .local70 small,#ask .foot70{display:block;flex-basis:100%;line-height:1.5;color:#4d6862;font-size:12px}
+#ask .more70 button,#ask .local70 button{white-space:normal;line-height:1.35;font-size:14px;border:1px solid #bedbd1;border-radius:12px;min-height:42px;padding:9px 13px}
+#ask .local70{border-radius:12px;background:#eff7f3;padding:14px}
+#ask .local70 ul{margin:0;padding-left:18px;font-size:15px;line-height:1.55}
+#ask .foot70{border-top:1px solid #dae4df;padding-top:12px;margin-top:18px}
+#response{scroll-margin-top:80px}
+#ask .panel:has(#starter6) h2{margin:0 0 10px}
+#ask .starter70{font-size:14px;line-height:1.5;margin:8px 0 12px;color:#476560}
+#ask #starter6 button{min-height:46px;line-height:1.45;font-size:15px}
+#ask .library61{border-color:#cbdfd4}
+#ask .library61 summary{min-height:44px}
+#ask #query{font-size:16px}
+#ask .rag70 button:focus-visible,#ask .rag70 a:focus-visible{outline:3px solid #a76e20;outline-offset:3px}
+#ask .rag70 .local70:has(#output70:empty) #output70{display:none}
+@media(max-width:600px){
+ #ask .intro70{font-size:13px;margin-bottom:11px}
+ #ask #query{min-height:92px;margin-bottom:6px}
+ #ask .rag70 h2{font-size:23px}
+ #ask .quote70 p{font-size:15px}
+ #ask #question{padding:14px}
+ #ask .stack{gap:12px}
+ #ask #hint61{display:none}
+ #ask .ribbon70{font-size:10px}
+}
+.brand .ver70{padding:4px 6px;border-radius:5px;background:#26645e;font-size:11px;line-height:1;letter-spacing:.02em;color:#e2fff4}
+.rag70{container-type:inline-size}
+@container(min-width:570px){
+ .split70{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+ #ask .split70 .quote70{display:flex;flex-direction:column;margin-top:0}
+ #ask .split70 .source70{margin-top:auto}
+}
+#ask .facts70>.quote70>p:first-child{margin-top:0}
+main.wrap .links61 button.emergency{justify-content:center}
+@media(max-width:520px){.links61 button.emergency svg{position:static;margin:0}.links61 button.emergency{align-items:center!important}}
+#inside70:empty{display:none}
+#inside70:not(:empty){border-bottom:1px solid #c5dcd0;padding-bottom:8px;margin-bottom:10px}
+#inside70 h3{margin:10px 0 5px}
+#inside70 button.row9{min-height:48px;white-space:normal}
+#inside70 small{display:block;line-height:1.4;color:#4b6961}

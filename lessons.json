@@ -1,0 +1,154 @@
+{
+  "FG-040": [
+    "What is photosynthesis?",
+    "Plants use light energy to turn carbon dioxide and water into sugars. Oxygen is released in the process. Algae and some bacteria also photosynthesize."
+  ],
+  "FG-041": [
+    "What is chlorophyll?",
+    "Chlorophyll is a green pigment that absorbs light needed for photosynthesis. In plants it is found in chloroplasts."
+  ],
+  "FG-042": [
+    "How many planets are in the solar system?",
+    "Eight planets orbit the Sun. In order of increasing distance they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+  ],
+  "FG-043": [
+    "Is Pluto a planet?",
+    "Pluto is classified as a dwarf planet. It is outside the group of eight major planets."
+  ],
+  "FG-044": [
+    "Which planet is closest to the Sun?",
+    "Mercury is the innermost planet in our solar system."
+  ],
+  "FG-045": [
+    "Which planet is the largest?",
+    "Jupiter is the largest planet in our solar system. It is a gas giant."
+  ],
+  "FG-046": [
+    "How long is a year on Earth?",
+    "Earth takes about 365.25 days to orbit the Sun. Leap days help keep calendars aligned with that orbit."
+  ],
+  "FG-047": [
+    "What causes seasons?",
+    "Earth’s axis tilts relative to its orbit. As Earth moves around the Sun, the hemispheres receive different amounts of daylight and direct sunlight."
+  ],
+  "FG-048": [
+    "What is the atmosphere of Earth made of?",
+    "Near the surface, dry air is roughly 78% nitrogen and 21% oxygen. Argon and other gases make up most of the rest."
+  ],
+  "FG-049": [
+    "What is the Sun?",
+    "The Sun is the star at the centre of our solar system. Its gravity keeps planets in orbit and it supplies Earth with light and heat."
+  ],
+  "FG-050": [
+    "How does the Sun produce energy?",
+    "Nuclear fusion in the core combines hydrogen nuclei into helium, releasing energy."
+  ],
+  "FG-051": [
+    "Why does the Moon have phases?",
+    "Sunlight illuminates half of the Moon. As it orbits Earth, we see different fractions of that sunlit half."
+  ],
+  "FG-052": [
+    "Why do we see the same side of the Moon?",
+    "The Moon takes about as long to rotate once as it takes to orbit Earth. This is called synchronous rotation."
+  ],
+  "FG-053": [
+    "What is the water cycle?",
+    "Water moves among the atmosphere, land and oceans. Evaporation, condensation, precipitation, infiltration and runoff help move it between these places."
+  ],
+  "FG-054": [
+    "What is evaporation?",
+    "Liquid water changes into water vapour. Energy from sunlight drives much of the evaporation from lakes and oceans."
+  ],
+  "FG-055": [
+    "What is condensation?",
+    "Water vapour changes into liquid droplets. Cloud formation is a familiar example."
+  ],
+  "FG-056": [
+    "How does a Python for loop work?",
+    "A for loop visits each item in an iterable. To print 1 through 5, use the following code.\n\nfor i in range(1, 6):\n    print(i)"
+  ],
+  "FG-057": [
+    "What does range do in Python?",
+    "range produces an integer sequence with an excluded stop value. For example, list(range(2, 8, 2)) gives [2, 4, 6]."
+  ],
+  "FG-058": [
+    "What is a Python function?",
+    "A function groups reusable instructions under a name. Parameters receive inputs and return sends back a result.\n\ndef square(n):\n    return n * n"
+  ],
+  "FG-059": [
+    "What is break in Python?",
+    "break exits the nearest enclosing loop immediately. For example, use it to stop a search after finding a match."
+  ],
+  "FG-060": [
+    "What is continue in Python?",
+    "continue skips the rest of the current iteration and advances to the next one."
+  ],
+  "FG-061": [
+    "What is a Python list?",
+    "A list is an ordered, editable collection. Example: scores = [75, 82]. Calling scores.append(90) adds a third value."
+  ],
+  "FG-062": [
+    "What is a tuple in Python?",
+    "A tuple holds an ordered sequence whose items cannot be reassigned. Example: point = (3, 4)."
+  ],
+  "FG-063": [
+    "What is a Python dictionary?",
+    "A dictionary maps unique keys to values. Example: marks = {\"math\": 90}. The expression marks[\"math\"] gives 90."
+  ],
+  "FG-064": [
+    "What is a set in Python?",
+    "A set stores distinct elements without a fixed order. For example, set([2, 2, 3]) contains just 2 and 3."
+  ],
+  "FG-065": [
+    "How do I remove duplicates in Python?",
+    "For hashable items, set(values) removes duplicates. To preserve first occurrence order, use list(dict.fromkeys(values))."
+  ],
+  "FG-066": [
+    "What is artificial intelligence?",
+    "Artificial intelligence describes computer systems that perform tasks such as recognising patterns, interpreting language and making decisions. A spam filter is one example."
+  ],
+  "FG-067": [
+    "What is machine learning?",
+    "Machine learning is a branch of AI in which a model learns patterns from examples. A model trained on labelled emails can classify new messages as spam or ordinary mail."
+  ],
+  "FG-068": [
+    "What is deep learning?",
+    "Deep learning uses neural networks with multiple layers to learn representations from data. Applications include speech recognition and image classification."
+  ],
+  "FG-069": [
+    "What is generative AI?",
+    "Generative AI produces content such as text, images or code from patterns learned during training. Plausible output can still contain errors."
+  ],
+  "FG-320": [
+    "Why is the sky blue?",
+    "Sunlight contains many colours. Air molecules scatter short wavelengths like blue more strongly than longer wavelengths like red. That scattered blue light reaches your eyes from across the sky."
+  ],
+  "FG-321": [
+    "Why are sunsets red?",
+    "Near sunset, sunlight travels through more air. Much of the blue light scatters out of the direct path, leaving more orange and red light to reach your eyes."
+  ],
+  "FG-322": [
+    "What makes a rainbow?",
+    "When sunlight enters a water droplet, it bends. Different colours bend by different amounts. Light reflects inside the drop and bends again as it leaves, sending different colours towards your eyes at different angles."
+  ],
+  "FG-323": [
+    "Why does the Moon shine?",
+    "The Moon reflects sunlight. We see the part of its sunlit half that faces Earth, which changes as the Moon orbits us."
+  ],
+  "FG-324": [
+    "What is a Python variable?",
+    "A variable is a name that refers to a value. After score = 3, the name score refers to the integer 3. Running score = score + 1 makes it refer to 4."
+  ],
+  "FG-325": [
+    "How does a Python if statement work?",
+    "Python tests the condition after if. If it is true, Python runs that indented block. Otherwise it checks any elif conditions in order and uses else if none match."
+  ],
+  "FG-326": [
+    "What is a Python exception?",
+    "An exception signals a problem while a program runs. For example, dividing by zero raises ZeroDivisionError. A matching except block can handle it."
+  ],
+  "FG-327": [
+    "What is recursion?",
+    "Recursion is when a function calls itself to solve a smaller version of a problem. A stopping condition called a base case prevents endless calls. For instance, factorial(3) uses 3 × factorial(2) and stops at factorial(1) = 1."
+  ]
+}

@@ -1,0 +1,64 @@
+/* FieldGuide 6.1 */
+:root{--pine61:#073f40;--edge61:#d6e4dd;--paper61:#fffefa}
+html{scroll-padding-block:24px calc(92px + env(safe-area-inset-bottom))}
+.skip61{position:fixed;left:14px;top:-130px;background:white;color:var(--pine61);padding:14px;z-index:100}
+.skip61:focus{top:12px}
+body{background:#f5f7f3}
+main.wrap .panel{border:1px solid var(--edge61);box-shadow:0 3px 12px #123f3910;border-radius:18px}
+.links61{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-block:12px}
+.links61 button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:14px;background:#e2f2eb;border:1px solid #bfded0;color:var(--pine61);font-weight:650}
+.links61 .emergency{background:#fff1ee;border-color:#ecc9c0;color:#94291e}
+.links61 button:hover{box-shadow:inset 0 0 0 1px currentColor}
+.drawer61{margin:10px 0;border:1px solid var(--edge61);background:var(--paper61);border-radius:14px;padding-inline:16px;color:var(--pine61)}
+.drawer61 summary{display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer;font-size:15px;font-weight:650;list-style:none}
+.drawer61 summary::-webkit-details-marker{display:none}
+.drawer61 summary span{margin-left:auto;font-size:13px;font-weight:500;color:#48635b}
+.drawer61 summary:after{content:"+";margin-left:auto;font-size:20px;font-weight:450}
+.drawer61[open] summary:after{content:"−"}
+.drawer61[open]{padding-bottom:10px}
+.drawer61 summary:focus-visible{outline:3px solid #b8740c;outline-offset:3px}
+#ask .ai6{padding:0;background:none;border:none;box-shadow:none}
+#ask .library61{margin:8px 0 0}
+#ask #question{border-top:4px solid #087663}
+#ask #query{min-height:110px;resize:vertical;line-height:1.55;padding:15px;background:#f8fbf8;color:#153834}
+#ask #response .answer6 p,#ask .bubble,.medtext6{line-height:1.65;overflow-wrap:anywhere}
+#ask #response:empty,#ask #turns:empty,#ask #info:empty,#ask .stack:has(#response:empty) #rate9{display:none}
+#ask #info:not(:empty){display:block;margin-top:10px;color:#315750}
+#hint61{display:block;text-align:right;margin-top:6px;color:#51695f}
+#roundQueue{scroll-margin-top:16px}
+#clear61{width:100%;margin-top:8px}
+#today aside.band3{font-size:13px;padding:8px 14px;display:flex;justify-content:space-between;background:#e6f1ec;color:#184c41}
+#today #vault51{margin:0;min-height:44px}
+@media(max-width:900px){
+ main.wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+ header nav{box-shadow:0 -5px 22px #123a3210}
+ header nav button{min-width:0;min-height:56px}
+ main.wrap input:not([type=radio]):not([type=checkbox]),main.wrap select,main.wrap textarea,dialog input,dialog textarea,dialog select,#today #qSearch{font-size:16px;max-width:100%}
+ #today .between .link,#today .queueTabs button,#today .askbox #samples button,#ask button,#book button,dialog button,.toolbar button,#today #launch4 button{min-height:44px}
+ dialog{max-width:calc(100vw - 20px);max-height:88dvh;overflow:auto;overscroll-behavior:contain}
+ #hint61{display:none}
+ #ask .between{flex-wrap:wrap;gap:8px}
+ #ask #scope6{flex:1;min-width:140px}
+ #ask .stack,#today .stack,#first .stop,.links61 button{min-width:0}
+ #today .queueTabs button{white-space:normal;line-height:1.25}
+}
+@media(max-width:600px){
+ .drawer61 summary span{display:none}
+ .links61{gap:6px}
+ .links61 button{flex-direction:column;gap:4px;padding:9px 2px;font-size:13px}
+ #today aside.band3{font-size:12px;padding:9px 12px}
+ #today #status51{display:block;width:100%}
+ #today .tools9{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #ask .panel,#today #roundQueue{padding:14px}
+ #ask .between select{width:auto}
+ #ask h1{font-size:26px}
+ #today #roundBar #readiness{display:none}
+ #today #roundBar{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}
+ #today #roundBar #progressInfo{grid-column:1;grid-row:1}
+ #today #roundBar button{grid-column:2;grid-row:1}
+ #today #welcome{max-width:74%}
+ #today #welcome .primary{max-width:100%;white-space:normal;min-height:46px}
+ #ask .actions,#ask #suggest6{flex-wrap:wrap}
+}
+@media(max-width:370px){.links61 button{font-size:12px}#today .queueTabs{flex-wrap:wrap}#today .queueTabs button{flex:1 1 74px}#today #welcome{max-width:82%}}
+@media(max-width:600px){#today #tools61{display:inline;font-size:12px}#today .drawer61 summary{gap:5px;font-size:14px}#today .links61 button{overflow-wrap:anywhere}}

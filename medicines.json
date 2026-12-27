@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Paracetamol",
+    "alias": "acetaminophen|paracetemol|பாராசிட்டமால்|பாராசிடமால்|पैरासिटामोल|पेरासिटामोल",
+    "use": "For pain and fever. It is also called acetaminophen.",
+    "side": "Side effects are rare with correct use. Too much can cause serious liver injury. Cold remedies may contain it too.",
+    "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+  },
+  {
+    "name": "Ibuprofen",
+    "alias": "ஐபுபுரோஃபன்|इबुप्रोफेन",
+    "use": "Relieves pain and inflammation. It belongs to the NSAID family.",
+    "side": "Dizziness, indigestion and stomach pain can occur.",
+    "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/"
+  },
+  {
+    "name": "Aspirin",
+    "alias": "ஆஸ்பிரின்|एस्पिरिन",
+    "use": "Different preparations are used for pain or for reducing the risk of blood clots. They have different purposes.",
+    "side": "It can make bleeding more likely.",
+    "url": "https://www.nhs.uk/medicines/aspirin-for-pain-relief/"
+  },
+  {
+    "name": "Diclofenac",
+    "alias": "",
+    "use": "An anti-inflammatory pain reliever available in several forms.",
+    "side": "Headache, dizziness or diarrhoea may occur. Gel can irritate the skin.",
+    "url": "https://www.nhs.uk/medicines/diclofenac/"
+  },
+  {
+    "name": "Naproxen",
+    "alias": "",
+    "use": "Reduces pain and inflammation.",
+    "side": "Possible effects include headache, dizziness and rash.",
+    "url": "https://www.nhs.uk/medicines/naproxen/"
+  },
+  {
+    "name": "Amoxicillin",
+    "alias": "amoxycillin|அமோக்சிசிலின்|एमोक्सिसिलिन",
+    "use": "A penicillin antibiotic for certain bacterial infections. It does not treat viral colds.",
+    "side": "Nausea, rash and diarrhoea can occur.",
+    "url": "https://www.nhs.uk/medicines/amoxicillin/"
+  },
+  {
+    "name": "Azithromycin",
+    "alias": "அசித்ரோமைசின்|एज़िथ्रोमाइसिन",
+    "use": "A macrolide antibiotic for selected bacterial infections.",
+    "side": "Possible effects include nausea, diarrhoea or a change in taste.",
+    "url": "https://www.nhs.uk/medicines/azithromycin/about-azithromycin/"
+  },
+  {
+    "name": "Metronidazole",
+    "alias": "",
+    "use": "An antimicrobial used for certain infections. The formulation matters.",
+    "side": "Some forms may cause nausea, diarrhoea or a metallic taste.",
+    "url": "https://www.nhs.uk/medicines/metronidazole/about-metronidazole/"
+  },
+  {
+    "name": "Doxycycline",
+    "alias": "",
+    "use": "An antibiotic used for certain infections and sometimes for malaria prevention.",
+    "side": "Sun sensitivity, nausea and rash can occur.",
+    "url": "https://www.nhs.uk/medicines/doxycycline/"
+  },
+  {
+    "name": "Amlodipine",
+    "alias": "அம்லோடிபின்|एम्लोडिपिन",
+    "use": "Used for high blood pressure and angina.",
+    "side": "Ankle swelling, headache or dizziness can occur.",
+    "url": "https://www.nhs.uk/medicines/amlodipine/about-amlodipine/"
+  },
+  {
+    "name": "Losartan",
+    "alias": "",
+    "use": "Used for high blood pressure and heart failure.",
+    "side": "Dizziness is possible.",
+    "url": "https://www.nhs.uk/medicines/losartan/"
+  },
+  {
+    "name": "Enalapril",
+    "alias": "",
+    "use": "An ACE inhibitor used for high blood pressure and heart failure.",
+    "side": "Headache, nausea and dizziness can occur.",
+    "url": "https://www.nhs.uk/medicines/enalapril/"
+  },
+  {
+    "name": "Ramipril",
+    "alias": "",
+    "use": "Helps widen blood vessels and reduce blood pressure.",
+    "side": "Possible effects include a dry cough and dizziness.",
+    "url": "https://www.nhs.uk/medicines/ramipril/about-ramipril/"
+  },
+  {
+    "name": "Atorvastatin",
+    "alias": "",
+    "use": "A statin that lowers cholesterol and can reduce cardiovascular risk.",
+    "side": "Nausea or digestive problems may occur.",
+    "url": "https://www.nhs.uk/medicines/atorvastatin/"
+  },
+  {
+    "name": "Metformin",
+    "alias": "மெட்ஃபார்மின்|மெட்பார்மின்|मेटफॉर्मिन",
+    "use": "Helps control blood glucose in type 2 diabetes. It is also prescribed for some other conditions.",
+    "side": "Nausea and diarrhoea are possible.",
+    "url": "https://www.nhs.uk/medicines/metformin/about-metformin/"
+  },
+  {
+    "name": "Gliclazide",
+    "alias": "",
+    "use": "Lowers blood glucose in type 2 diabetes.",
+    "side": "Low blood sugar and diarrhoea can occur.",
+    "url": "https://www.nhs.uk/medicines/gliclazide/about-gliclazide/"
+  },
+  {
+    "name": "Insulin",
+    "alias": "இன்சுலின்|इंसुलिन",
+    "use": "A hormone also used as a medicine to manage diabetes. Different types work for different lengths of time.",
+    "side": "Low blood sugar can occur and can be serious.",
+    "url": "https://www.nhs.uk/medicines/insulin/"
+  },
+  {
+    "name": "Levothyroxine",
+    "alias": "thyroxine",
+    "use": "Replaces thyroid hormone in people with an underactive thyroid.",
+    "side": "Headaches are possible. Blood tests guide treatment.",
+    "url": "https://www.nhs.uk/medicines/levothyroxine/"
+  },
+  {
+    "name": "Empagliflozin",
+    "alias": "",
+    "use": "Used for type 2 diabetes and certain heart or kidney conditions.",
+    "side": "Thirst, increased urination and thrush are possible.",
+    "url": "https://www.nhs.uk/medicines/empagliflozin/about-empagliflozin/"
+  },
+  {
+    "name": "Cetirizine",
+    "alias": "cetrizine|செடிரிசின்|सेटिरीज़ीन",
+    "use": "An antihistamine for allergy symptoms.",
+    "side": "Sleepiness, dizziness and headache may occur.",
+    "url": "https://www.nhs.uk/medicines/cetirizine/"
+  },
+  {
+    "name": "Loratadine",
+    "alias": "",
+    "use": "An antihistamine for allergy symptoms.",
+    "side": "It can cause sleepiness in some people.",
+    "url": "https://www.nhs.uk/medicines/loratadine/about-loratadine/"
+  },
+  {
+    "name": "Montelukast",
+    "alias": "",
+    "use": "Used to help prevent asthma symptoms.",
+    "side": "Nausea, diarrhoea or rash can occur.",
+    "url": "https://www.nhs.uk/medicines/montelukast/about-montelukast/"
+  },
+  {
+    "name": "Salbutamol",
+    "alias": "albuterol",
+    "use": "An inhaled bronchodilator also called albuterol. It helps open narrowed airways.",
+    "side": "Some people notice shaking or headache.",
+    "url": "https://medlineplus.gov/druginfo/meds/a682145.html"
+  },
+  {
+    "name": "Prednisolone",
+    "alias": "",
+    "use": "A steroid that reduces inflammation in various conditions.",
+    "side": "Headache and nausea can occur.",
+    "url": "https://www.nhs.uk/medicines/prednisolone/"
+  },
+  {
+    "name": "Omeprazole",
+    "alias": "",
+    "use": "Reduces stomach acid and can help with heartburn.",
+    "side": "Possible effects include nausea, constipation or diarrhoea.",
+    "url": "https://www.nhs.uk/medicines/omeprazole/"
+  },
+  {
+    "name": "Pantoprazole",
+    "alias": "",
+    "use": "Reduces stomach acid and is used for acid reflux.",
+    "side": "Headache or diarrhoea can occur.",
+    "url": "https://www.nhs.uk/medicines/pantoprazole/about-pantoprazole/"
+  },
+  {
+    "name": "Loperamide",
+    "alias": "",
+    "use": "Slows bowel movement to control some forms of diarrhoea.",
+    "side": "Nausea and constipation can occur.",
+    "url": "https://www.nhs.uk/medicines/loperamide/"
+  },
+  {
+    "name": "Ferrous sulfate",
+    "alias": "ferrous sulphate",
+    "use": "An iron supplement used for iron deficiency anaemia.",
+    "side": "Nausea, constipation or diarrhoea may occur.",
+    "url": "https://www.nhs.uk/medicines/ferrous-sulfate/"
+  },
+  {
+    "name": "Folic acid",
+    "alias": "folate|vitamin b9|फोलिक एसिड|ஃபோலிக் அமிலம்",
+    "use": "A form of vitamin B9 used for folate deficiency and to support early fetal development.",
+    "side": "Bloating and nausea can occur.",
+    "url": "https://www.nhs.uk/medicines/folic-acid/"
+  },
+  {
+    "name": "Fluoxetine",
+    "alias": "",
+    "use": "An antidepressant used for depression and some other mental health conditions.",
+    "side": "Headache, nausea and dizziness can occur.",
+    "url": "https://www.nhs.uk/medicines/fluoxetine/"
+  },
+  {
+    "name": "Sertraline",
+    "alias": "",
+    "use": "An antidepressant used for depression and other mental health conditions.",
+    "side": "Nausea, dizziness or diarrhoea may occur.",
+    "url": "https://www.nhs.uk/medicines/sertraline/about-sertraline/"
+  },
+  {
+    "name": "Warfarin",
+    "alias": "",
+    "use": "An anticoagulant that helps prevent blood clots.",
+    "side": "Bleeding is an important risk.",
+    "url": "https://www.nhs.uk/medicines/warfarin/"
+  },
+  {
+    "name": "Clopidogrel",
+    "alias": "",
+    "use": "An antiplatelet medicine used to reduce the chance of a blood clot.",
+    "side": "Bruising or bleeding can occur more easily.",
+    "url": "https://www.nhs.uk/medicines/clopidogrel/about-clopidogrel/"
+  },
+  {
+    "name": "Cefixime",
+    "alias": "",
+    "use": "A cephalosporin antibiotic for selected bacterial infections.",
+    "side": "Possible effects include stomach pain, nausea and diarrhoea.",
+    "url": "https://medlineplus.gov/druginfo/meds/a690007.html"
+  },
+  {
+    "name": "Ceftazidime",
+    "alias": "",
+    "use": "An injectable antibiotic used for some bacterial infections.",
+    "side": "The injection site can become painful or red. Diarrhoea can occur.",
+    "url": "https://medlineplus.gov/druginfo/meds/a686007.html"
+  },
+  {
+    "name": "Levocetirizine",
+    "alias": "levocetrizine",
+    "use": "Used for relief of allergy symptoms.",
+    "side": "Sleepiness can occur.",
+    "url": "https://medlineplus.gov/druginfo/meds/a607056.html"
+  },
+  {
+    "name": "Ondansetron",
+    "alias": "",
+    "use": "Helps prevent nausea and vomiting related to surgery or cancer treatment.",
+    "side": "Headache, tiredness or drowsiness can occur.",
+    "url": "https://medlineplus.gov/druginfo/meds/a601209.html"
+  },
+  {
+    "name": "Ciprofloxacin",
+    "alias": "",
+    "use": "An antibiotic used for some infections. Its risks depend on the form used.",
+    "side": "Nausea or headache can occur. Check the specific formulation with a pharmacist.",
+    "url": "https://www.nhs.uk/medicines/ciprofloxacin/"
+  },
+  {
+    "name": "Co-amoxiclav",
+    "alias": "coamoxiclav|amoxicillin clavulanate|amoxicillin clavulanic acid",
+    "use": "An antibiotic combining amoxicillin and clavulanic acid for certain bacterial infections.",
+    "side": "Diarrhoea, nausea or vomiting may occur.",
+    "url": "https://www.nhs.uk/medicines/co-amoxiclav/"
+  },
+  {
+    "name": "Cefalexin",
+    "alias": "cephalexin",
+    "use": "An antibiotic for some bacterial infections.",
+    "side": "Stomach cramps, nausea and diarrhoea are possible.",
+    "url": "https://www.nhs.uk/medicines/cefalexin/"
+  },
+  {
+    "name": "Fluconazole",
+    "alias": "",
+    "use": "An antifungal used for certain fungal infections.",
+    "side": "Headache, diarrhoea or stomach discomfort can occur.",
+    "url": "https://www.nhs.uk/medicines/fluconazole/"
+  },
+  {
+    "name": "Mebendazole",
+    "alias": "",
+    "use": "Used for some intestinal worm infections.",
+    "side": "Stomach discomfort and diarrhoea can occur.",
+    "url": "https://www.nhs.uk/medicines/mebendazole/"
+  },
+  {
+    "name": "Fexofenadine",
+    "alias": "",
+    "use": "An antihistamine for allergy symptoms.",
+    "side": "Headache or drowsiness may occur.",
+    "url": "https://www.nhs.uk/medicines/fexofenadine/"
+  },
+  {
+    "name": "Domperidone",
+    "alias": "",
+    "use": "Used in selected cases of nausea and vomiting.",
+    "side": "Dry mouth is a possible side effect.",
+    "url": "https://www.nhs.uk/medicines/domperidone/"
+  },
+  {
+    "name": "Bisoprolol",
+    "alias": "",
+    "use": "Used for high blood pressure, angina and heart failure.",
+    "side": "Headaches and low blood pressure may occur.",
+    "url": "https://www.nhs.uk/medicines/bisoprolol/"
+  },
+  {
+    "name": "Rosuvastatin",
+    "alias": "",
+    "use": "Lowers cholesterol and helps reduce cardiovascular risk.",
+    "side": "Headache, dizziness or nausea can occur.",
+    "url": "https://www.nhs.uk/medicines/rosuvastatin/"
+  },
+  {
+    "name": "Sitagliptin",
+    "alias": "",
+    "use": "Helps control blood glucose in type 2 diabetes.",
+    "side": "Headache is a possible side effect.",
+    "url": "https://www.nhs.uk/medicines/sitagliptin/"
+  },
+  {
+    "name": "Lansoprazole",
+    "alias": "",
+    "use": "Reduces stomach acid and is used for reflux and stomach ulcers.",
+    "side": "Possible effects include nausea, headache and diarrhoea.",
+    "url": "https://www.nhs.uk/medicines/lansoprazole/about-lansoprazole/"
+  },
+  {
+    "name": "Esomeprazole",
+    "alias": "",
+    "use": "Reduces stomach acid and can relieve heartburn.",
+    "side": "Headache, stomach pain or diarrhoea can occur.",
+    "url": "https://www.nhs.uk/medicines/esomeprazole/about-esomeprazole/"
+  },
+  {
+    "name": "Metoprolol",
+    "alias": "",
+    "use": "A beta blocker used for high blood pressure and some heart conditions.",
+    "side": "Nausea, headache, dizziness or fatigue can occur.",
+    "url": "https://www.nhs.uk/medicines/metoprolol/about-metoprolol/"
+  }
+]

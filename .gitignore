@@ -1,0 +1,8 @@
+
+.fieldguide*/
+.env
+.env.*
+node_modules/
+*.db
+*.sqlite*
+__pycache__/

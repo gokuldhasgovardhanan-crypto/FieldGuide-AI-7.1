@@ -1,0 +1,31 @@
+MISS  What does the pancreas do?
+MISS  What is the function of the liver?
+MISS  How do kidneys filter blood?
+MISS  How does smoking affect the lungs?
+MISS  Why do we need sleep?
+MISS  What is the function of white blood cells?
+MISS  What triggers an asthma attack?
+MISS  Why is fibre important for digestion?
+MISS  What causes scurvy?
+MISS  What foods have calcium?
+MISS  Which vitamins help absorb calcium?
+MISS  Which foods are rich in iron?
+MISS  How does iron deficiency cause anemia?
+MISS  How does high blood sugar affect the eyes?
+MATCH How does a mosquito transmit dengue?
+MATCH What does an HbA1c test measure?
+MISS  Can high blood pressure damage kidneys?
+MISS  Why do people snore?
+MISS  How does diabetes affect the kidneys?
+MISS  Why is blood red?
+MISS  What is the role of platelets?
+MATCH What is the function of the thyroid?
+MISS  What is the job of the heart?
+MISS  What is the difference between TB and pneumonia?
+MISS  Compare MRI and CT
+MISS  Compare type 1 and type 2 diabetes
+MISS  What's the difference between dengue and malaria?
+MATCH What does a CBC test measure?
+MISS  What is the role of the immune system?
+MATCH What are some sources of vitamin C?
+6.8.1 selected questions with expected terms anywhere in answer 5 / 30 simulated DOM, median ms 2.7

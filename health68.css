@@ -1,0 +1,20 @@
+.health68{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.health68 button,.links68 button{font-size:14px;min-height:42px;border-radius:12px;white-space:normal;flex:1 1 125px}
+.health68 button{background:#e3f4ef;color:#105450;border:1px solid #bcded2;font-weight:650;padding:9px}
+.health68 button:hover,.health68 button:focus-visible{background:#c8e8dc}
+.health68 small{flex-basis:100%;font-size:12px;line-height:1.5}
+.care68{overflow-wrap:anywhere}
+.care68 .facts68{border-left:3px solid #278974;padding:14px 16px;background:#eef8f4;border-radius:0 13px 13px 0;color:#103d39}
+.care68 .facts68 p{margin:6px 0 14px;color:inherit}
+.care68 .facts68 p:last-child{margin-bottom:0}
+.care68 .links68{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}
+.care68 a{color:#005654;text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.care68 .links68 a{background:#ecf6f4;border-radius:10px;padding:10px;font-size:14px}
+.care68.danger a{color:#822420}
+.care68 label{display:block}
+#drugRows68{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:5px;margin-top:12px}
+#drugRows68 button{font-size:14px;min-height:40px;margin:0}
+.health68{margin:0 0 16px}.health68 button{font-size:13px;padding:8px 4px}.care68 .facts68{margin:12px 0}
+.health68 small a{color:#8f2620;font-weight:700;text-underline-offset:2px}
+.health68 small a{display:inline;min-height:0;padding:0;line-height:inherit}
+.health68 small{color:#385952}
