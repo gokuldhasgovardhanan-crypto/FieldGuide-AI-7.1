@@ -1,0 +1,3 @@
+PASS village opens exact district from PIN 641402
+PASS simulated GPS, rounded request, sorting, clear and offline fallback
+PASS encrypted report reload and tab isolation

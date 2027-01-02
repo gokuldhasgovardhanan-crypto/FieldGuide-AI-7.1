@@ -183,6 +183,7 @@ function clinical68(q,a){
  panel68('Your symptoms need individual assessment','Symptoms alone cannot confirm a diagnosis. Contact a clinician and describe the symptoms, when they began and whether they are getting worse. Seek urgent care if symptoms are severe or worsening quickly. Related topics below are for general information.')
  choices6(ids);return true
  }
+ if(education74(q,a,ids,personal))return true
  if(ids.length===1&&!exact6(q)&&!personal&&!/\b(pregnan\w*|child|newborn|danger signs|anc|hbnc|urgent|emergency|ors|how long|days|when|spread|contagious|lasts?|what about)\b/.test(t)){
  const title=docs6[ids[0]][0]
  if((title==='Headache'&&wants==='causes')||!['Common Cold','Dengue','Diabetes','Malaria','Fever','Flu','Cough','Headache','Sore Throat','Dehydration'].includes(title)&&wants!=='overview')return section6(ids[0],wants)

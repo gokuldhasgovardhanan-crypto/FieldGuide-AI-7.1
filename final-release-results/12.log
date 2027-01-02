@@ -1,0 +1,7 @@
+PASS source digests, web and standalone byte parity, all 532 district groups, no shared NIC coordinates in radius search
+PASS 320 px offline search, distance, filters, reset, Ask and emergency priority with no outbound requests
+PASS 360 px offline search, distance, filters, reset, Ask and emergency priority with no outbound requests
+PASS 1280 px offline search, distance, filters, reset, Ask and emergency priority with no outbound requests
+PASS coarse area only, 429, empty, provider error, invalid JSON, duplicate and inert text handling
+PASS live timeout preserves saved results and reset discards delayed responses
+PASS damaged index rejected independently and retry restored both sources

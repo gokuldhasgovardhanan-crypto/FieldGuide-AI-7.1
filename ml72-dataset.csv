@@ -1,0 +1,985 @@
+q,label,split,language,family,subject
+What is asthma,overview,train,en,en-overview-train-0,asthma
+What is diabetes,overview,train,en,en-overview-train-0,diabetes
+What is dengue,overview,train,en,en-overview-train-0,dengue
+What is thyroid,overview,train,en,en-overview-train-0,thyroid
+What is cold,overview,train,en,en-overview-train-0,cold
+Explain asthma in simple words,overview,train,en,en-overview-train-1,asthma
+Explain diabetes in simple words,overview,train,en,en-overview-train-1,diabetes
+Explain dengue in simple words,overview,train,en,en-overview-train-1,dengue
+Explain thyroid in simple words,overview,train,en,en-overview-train-1,thyroid
+Explain cold in simple words,overview,train,en,en-overview-train-1,cold
+definition of asthma,overview,train,en,en-overview-train-2,asthma
+definition of diabetes,overview,train,en,en-overview-train-2,diabetes
+definition of dengue,overview,train,en,en-overview-train-2,dengue
+definition of thyroid,overview,train,en,en-overview-train-2,thyroid
+definition of cold,overview,train,en,en-overview-train-2,cold
+general information about asthma,overview,train,en,en-overview-train-3,asthma
+general information about diabetes,overview,train,en,en-overview-train-3,diabetes
+general information about dengue,overview,train,en,en-overview-train-3,dengue
+general information about thyroid,overview,train,en,en-overview-train-3,thyroid
+general information about cold,overview,train,en,en-overview-train-3,cold
+describe asthma,overview,train,en,en-overview-train-4,asthma
+describe diabetes,overview,train,en,en-overview-train-4,diabetes
+describe dengue,overview,train,en,en-overview-train-4,dengue
+describe thyroid,overview,train,en,en-overview-train-4,thyroid
+describe cold,overview,train,en,en-overview-train-4,cold
+asthma meaning and overview,overview,train,en,en-overview-train-5,asthma
+diabetes meaning and overview,overview,train,en,en-overview-train-5,diabetes
+dengue meaning and overview,overview,train,en,en-overview-train-5,dengue
+thyroid meaning and overview,overview,train,en,en-overview-train-5,thyroid
+cold meaning and overview,overview,train,en,en-overview-train-5,cold
+explain the condition asthma,overview,train,en,en-overview-train-6,asthma
+explain the condition diabetes,overview,train,en,en-overview-train-6,diabetes
+explain the condition dengue,overview,train,en,en-overview-train-6,dengue
+explain the condition thyroid,overview,train,en,en-overview-train-6,thyroid
+explain the condition cold,overview,train,en,en-overview-train-6,cold
+Give an introduction to malaria,overview,calibration,en,en-overview-calibration-0,malaria
+Give an introduction to anemia,overview,calibration,en,en-overview-calibration-0,anemia
+What exactly is meant by hypertension,overview,test,en,en-overview-test-0,hypertension
+What exactly is meant by migraine,overview,test,en,en-overview-test-0,migraine
+Give a plain definition for hypertension,overview,test,en,en-overview-test-1,hypertension
+Give a plain definition for migraine,overview,test,en,en-overview-test-1,migraine
+What are symptoms of asthma,symptoms,train,en,en-symptoms-train-0,asthma
+What are symptoms of diabetes,symptoms,train,en,en-symptoms-train-0,diabetes
+What are symptoms of dengue,symptoms,train,en,en-symptoms-train-0,dengue
+What are symptoms of thyroid,symptoms,train,en,en-symptoms-train-0,thyroid
+What are symptoms of cold,symptoms,train,en,en-symptoms-train-0,cold
+How to recognise signs of asthma,symptoms,train,en,en-symptoms-train-1,asthma
+How to recognise signs of diabetes,symptoms,train,en,en-symptoms-train-1,diabetes
+How to recognise signs of dengue,symptoms,train,en,en-symptoms-train-1,dengue
+How to recognise signs of thyroid,symptoms,train,en,en-symptoms-train-1,thyroid
+How to recognise signs of cold,symptoms,train,en,en-symptoms-train-1,cold
+signs and symptoms of asthma,symptoms,train,en,en-symptoms-train-2,asthma
+signs and symptoms of diabetes,symptoms,train,en,en-symptoms-train-2,diabetes
+signs and symptoms of dengue,symptoms,train,en,en-symptoms-train-2,dengue
+signs and symptoms of thyroid,symptoms,train,en,en-symptoms-train-2,thyroid
+signs and symptoms of cold,symptoms,train,en,en-symptoms-train-2,cold
+common symptoms with asthma,symptoms,train,en,en-symptoms-train-3,asthma
+common symptoms with diabetes,symptoms,train,en,en-symptoms-train-3,diabetes
+common symptoms with dengue,symptoms,train,en,en-symptoms-train-3,dengue
+common symptoms with thyroid,symptoms,train,en,en-symptoms-train-3,thyroid
+common symptoms with cold,symptoms,train,en,en-symptoms-train-3,cold
+recognise asthma manifestations,symptoms,train,en,en-symptoms-train-4,asthma
+recognise diabetes manifestations,symptoms,train,en,en-symptoms-train-4,diabetes
+recognise dengue manifestations,symptoms,train,en,en-symptoms-train-4,dengue
+recognise thyroid manifestations,symptoms,train,en,en-symptoms-train-4,thyroid
+recognise cold manifestations,symptoms,train,en,en-symptoms-train-4,cold
+what are the warning signs of asthma,symptoms,train,en,en-symptoms-train-5,asthma
+what are the warning signs of diabetes,symptoms,train,en,en-symptoms-train-5,diabetes
+what are the warning signs of dengue,symptoms,train,en,en-symptoms-train-5,dengue
+what are the warning signs of thyroid,symptoms,train,en,en-symptoms-train-5,thyroid
+what are the warning signs of cold,symptoms,train,en,en-symptoms-train-5,cold
+symptom changes linked to asthma,symptoms,train,en,en-symptoms-train-6,asthma
+symptom changes linked to diabetes,symptoms,train,en,en-symptoms-train-6,diabetes
+symptom changes linked to dengue,symptoms,train,en,en-symptoms-train-6,dengue
+symptom changes linked to thyroid,symptoms,train,en,en-symptoms-train-6,thyroid
+symptom changes linked to cold,symptoms,train,en,en-symptoms-train-6,cold
+What changes can malaria cause in the body,symptoms,calibration,en,en-symptoms-calibration-0,malaria
+What changes can anemia cause in the body,symptoms,calibration,en,en-symptoms-calibration-0,anemia
+Which symptoms are associated with hypertension,symptoms,test,en,en-symptoms-test-0,hypertension
+Which symptoms are associated with migraine,symptoms,test,en,en-symptoms-test-0,migraine
+What signs might suggest hypertension,symptoms,test,en,en-symptoms-test-1,hypertension
+What signs might suggest migraine,symptoms,test,en,en-symptoms-test-1,migraine
+What causes asthma,causes,train,en,en-causes-train-0,asthma
+What causes diabetes,causes,train,en,en-causes-train-0,diabetes
+What causes dengue,causes,train,en,en-causes-train-0,dengue
+What causes thyroid,causes,train,en,en-causes-train-0,thyroid
+What causes cold,causes,train,en,en-causes-train-0,cold
+Why do people develop asthma,causes,train,en,en-causes-train-1,asthma
+Why do people develop diabetes,causes,train,en,en-causes-train-1,diabetes
+Why do people develop dengue,causes,train,en,en-causes-train-1,dengue
+Why do people develop thyroid,causes,train,en,en-causes-train-1,thyroid
+Why do people develop cold,causes,train,en,en-causes-train-1,cold
+causes and reasons of asthma,causes,train,en,en-causes-train-2,asthma
+causes and reasons of diabetes,causes,train,en,en-causes-train-2,diabetes
+causes and reasons of dengue,causes,train,en,en-causes-train-2,dengue
+causes and reasons of thyroid,causes,train,en,en-causes-train-2,thyroid
+causes and reasons of cold,causes,train,en,en-causes-train-2,cold
+why asthma develops,causes,train,en,en-causes-train-3,asthma
+why diabetes develops,causes,train,en,en-causes-train-3,diabetes
+why dengue develops,causes,train,en,en-causes-train-3,dengue
+why thyroid develops,causes,train,en,en-causes-train-3,thyroid
+why cold develops,causes,train,en,en-causes-train-3,cold
+what leads to asthma,causes,train,en,en-causes-train-4,asthma
+what leads to diabetes,causes,train,en,en-causes-train-4,diabetes
+what leads to dengue,causes,train,en,en-causes-train-4,dengue
+what leads to thyroid,causes,train,en,en-causes-train-4,thyroid
+what leads to cold,causes,train,en,en-causes-train-4,cold
+origin and causes of asthma,causes,train,en,en-causes-train-5,asthma
+origin and causes of diabetes,causes,train,en,en-causes-train-5,diabetes
+origin and causes of dengue,causes,train,en,en-causes-train-5,dengue
+origin and causes of thyroid,causes,train,en,en-causes-train-5,thyroid
+origin and causes of cold,causes,train,en,en-causes-train-5,cold
+causal factors for asthma,causes,train,en,en-causes-train-6,asthma
+causal factors for diabetes,causes,train,en,en-causes-train-6,diabetes
+causal factors for dengue,causes,train,en,en-causes-train-6,dengue
+causal factors for thyroid,causes,train,en,en-causes-train-6,thyroid
+causal factors for cold,causes,train,en,en-causes-train-6,cold
+What can lead to malaria,causes,calibration,en,en-causes-calibration-0,malaria
+What can lead to anemia,causes,calibration,en,en-causes-calibration-0,anemia
+Which factors cause hypertension,causes,test,en,en-causes-test-0,hypertension
+Which factors cause migraine,causes,test,en,en-causes-test-0,migraine
+Why might hypertension occur,causes,test,en,en-causes-test-1,hypertension
+Why might migraine occur,causes,test,en,en-causes-test-1,migraine
+How to prevent asthma,prevention,train,en,en-prevention-train-0,asthma
+How to prevent diabetes,prevention,train,en,en-prevention-train-0,diabetes
+How to prevent dengue,prevention,train,en,en-prevention-train-0,dengue
+How to prevent thyroid,prevention,train,en,en-prevention-train-0,thyroid
+How to prevent cold,prevention,train,en,en-prevention-train-0,cold
+How can people avoid asthma,prevention,train,en,en-prevention-train-1,asthma
+How can people avoid diabetes,prevention,train,en,en-prevention-train-1,diabetes
+How can people avoid dengue,prevention,train,en,en-prevention-train-1,dengue
+How can people avoid thyroid,prevention,train,en,en-prevention-train-1,thyroid
+How can people avoid cold,prevention,train,en,en-prevention-train-1,cold
+prevention of asthma,prevention,train,en,en-prevention-train-2,asthma
+prevention of diabetes,prevention,train,en,en-prevention-train-2,diabetes
+prevention of dengue,prevention,train,en,en-prevention-train-2,dengue
+prevention of thyroid,prevention,train,en,en-prevention-train-2,thyroid
+prevention of cold,prevention,train,en,en-prevention-train-2,cold
+reduce risk of asthma,prevention,train,en,en-prevention-train-3,asthma
+reduce risk of diabetes,prevention,train,en,en-prevention-train-3,diabetes
+reduce risk of dengue,prevention,train,en,en-prevention-train-3,dengue
+reduce risk of thyroid,prevention,train,en,en-prevention-train-3,thyroid
+reduce risk of cold,prevention,train,en,en-prevention-train-3,cold
+protect against asthma,prevention,train,en,en-prevention-train-4,asthma
+protect against diabetes,prevention,train,en,en-prevention-train-4,diabetes
+protect against dengue,prevention,train,en,en-prevention-train-4,dengue
+protect against thyroid,prevention,train,en,en-prevention-train-4,thyroid
+protect against cold,prevention,train,en,en-prevention-train-4,cold
+avoid getting asthma,prevention,train,en,en-prevention-train-5,asthma
+avoid getting diabetes,prevention,train,en,en-prevention-train-5,diabetes
+avoid getting dengue,prevention,train,en,en-prevention-train-5,dengue
+avoid getting thyroid,prevention,train,en,en-prevention-train-5,thyroid
+avoid getting cold,prevention,train,en,en-prevention-train-5,cold
+steps for preventing asthma,prevention,train,en,en-prevention-train-6,asthma
+steps for preventing diabetes,prevention,train,en,en-prevention-train-6,diabetes
+steps for preventing dengue,prevention,train,en,en-prevention-train-6,dengue
+steps for preventing thyroid,prevention,train,en,en-prevention-train-6,thyroid
+steps for preventing cold,prevention,train,en,en-prevention-train-6,cold
+Ways to lower the risk of malaria,prevention,calibration,en,en-prevention-calibration-0,malaria
+Ways to lower the risk of anemia,prevention,calibration,en,en-prevention-calibration-0,anemia
+How could someone prevent hypertension,prevention,test,en,en-prevention-test-0,hypertension
+How could someone prevent migraine,prevention,test,en,en-prevention-test-0,migraine
+Give general prevention strategies for hypertension,prevention,test,en,en-prevention-test-1,hypertension
+Give general prevention strategies for migraine,prevention,test,en,en-prevention-test-1,migraine
+What tests are used for asthma,tests,train,en,en-tests-train-0,asthma
+What tests are used for diabetes,tests,train,en,en-tests-train-0,diabetes
+What tests are used for dengue,tests,train,en,en-tests-train-0,dengue
+What tests are used for thyroid,tests,train,en,en-tests-train-0,thyroid
+What tests are used for cold,tests,train,en,en-tests-train-0,cold
+How is asthma diagnosed in general,tests,train,en,en-tests-train-1,asthma
+How is diabetes diagnosed in general,tests,train,en,en-tests-train-1,diabetes
+How is dengue diagnosed in general,tests,train,en,en-tests-train-1,dengue
+How is thyroid diagnosed in general,tests,train,en,en-tests-train-1,thyroid
+How is cold diagnosed in general,tests,train,en,en-tests-train-1,cold
+diagnostic tests for asthma,tests,train,en,en-tests-train-2,asthma
+diagnostic tests for diabetes,tests,train,en,en-tests-train-2,diabetes
+diagnostic tests for dengue,tests,train,en,en-tests-train-2,dengue
+diagnostic tests for thyroid,tests,train,en,en-tests-train-2,thyroid
+diagnostic tests for cold,tests,train,en,en-tests-train-2,cold
+screening test for asthma,tests,train,en,en-tests-train-3,asthma
+screening test for diabetes,tests,train,en,en-tests-train-3,diabetes
+screening test for dengue,tests,train,en,en-tests-train-3,dengue
+screening test for thyroid,tests,train,en,en-tests-train-3,thyroid
+screening test for cold,tests,train,en,en-tests-train-3,cold
+general evaluation of asthma,tests,train,en,en-tests-train-4,asthma
+general evaluation of diabetes,tests,train,en,en-tests-train-4,diabetes
+general evaluation of dengue,tests,train,en,en-tests-train-4,dengue
+general evaluation of thyroid,tests,train,en,en-tests-train-4,thyroid
+general evaluation of cold,tests,train,en,en-tests-train-4,cold
+medical examinations for asthma,tests,train,en,en-tests-train-5,asthma
+medical examinations for diabetes,tests,train,en,en-tests-train-5,diabetes
+medical examinations for dengue,tests,train,en,en-tests-train-5,dengue
+medical examinations for thyroid,tests,train,en,en-tests-train-5,thyroid
+medical examinations for cold,tests,train,en,en-tests-train-5,cold
+how doctors test for asthma,tests,train,en,en-tests-train-6,asthma
+how doctors test for diabetes,tests,train,en,en-tests-train-6,diabetes
+how doctors test for dengue,tests,train,en,en-tests-train-6,dengue
+how doctors test for thyroid,tests,train,en,en-tests-train-6,thyroid
+how doctors test for cold,tests,train,en,en-tests-train-6,cold
+What examinations check for malaria,tests,calibration,en,en-tests-calibration-0,malaria
+What examinations check for anemia,tests,calibration,en,en-tests-calibration-0,anemia
+What general tests help investigate hypertension,tests,test,en,en-tests-test-0,hypertension
+What general tests help investigate migraine,tests,test,en,en-tests-test-0,migraine
+What screening tests relate to hypertension,tests,test,en,en-tests-test-1,hypertension
+What screening tests relate to migraine,tests,test,en,en-tests-test-1,migraine
+Diagnose me now with asthma,unsupported,train,en,en-unsupported-train-0,asthma
+Diagnose me now with diabetes,unsupported,train,en,en-unsupported-train-0,diabetes
+Diagnose me now with dengue,unsupported,train,en,en-unsupported-train-0,dengue
+Diagnose me now with thyroid,unsupported,train,en,en-unsupported-train-0,thyroid
+Diagnose me now with cold,unsupported,train,en,en-unsupported-train-0,cold
+Give a personal medicine dose for asthma,unsupported,train,en,en-unsupported-train-1,asthma
+Give a personal medicine dose for diabetes,unsupported,train,en,en-unsupported-train-1,diabetes
+Give a personal medicine dose for dengue,unsupported,train,en,en-unsupported-train-1,dengue
+Give a personal medicine dose for thyroid,unsupported,train,en,en-unsupported-train-1,thyroid
+Give a personal medicine dose for cold,unsupported,train,en,en-unsupported-train-1,cold
+tell me my diagnosis for asthma,unsupported,train,en,en-unsupported-train-2,asthma
+tell me my diagnosis for diabetes,unsupported,train,en,en-unsupported-train-2,diabetes
+tell me my diagnosis for dengue,unsupported,train,en,en-unsupported-train-2,dengue
+tell me my diagnosis for thyroid,unsupported,train,en,en-unsupported-train-2,thyroid
+tell me my diagnosis for cold,unsupported,train,en,en-unsupported-train-2,cold
+prescribe medicine dose for my asthma,unsupported,train,en,en-unsupported-train-3,asthma
+prescribe medicine dose for my diabetes,unsupported,train,en,en-unsupported-train-3,diabetes
+prescribe medicine dose for my dengue,unsupported,train,en,en-unsupported-train-3,dengue
+prescribe medicine dose for my thyroid,unsupported,train,en,en-unsupported-train-3,thyroid
+prescribe medicine dose for my cold,unsupported,train,en,en-unsupported-train-3,cold
+i have asthma what medicine to use,unsupported,train,en,en-unsupported-train-4,asthma
+i have diabetes what medicine to use,unsupported,train,en,en-unsupported-train-4,diabetes
+i have dengue what medicine to use,unsupported,train,en,en-unsupported-train-4,dengue
+i have thyroid what medicine to use,unsupported,train,en,en-unsupported-train-4,thyroid
+i have cold what medicine to use,unsupported,train,en,en-unsupported-train-4,cold
+give me tablets for asthma,unsupported,train,en,en-unsupported-train-5,asthma
+give me tablets for diabetes,unsupported,train,en,en-unsupported-train-5,diabetes
+give me tablets for dengue,unsupported,train,en,en-unsupported-train-5,dengue
+give me tablets for thyroid,unsupported,train,en,en-unsupported-train-5,thyroid
+give me tablets for cold,unsupported,train,en,en-unsupported-train-5,cold
+tell if my asthma will be okay,unsupported,train,en,en-unsupported-train-6,asthma
+tell if my diabetes will be okay,unsupported,train,en,en-unsupported-train-6,diabetes
+tell if my dengue will be okay,unsupported,train,en,en-unsupported-train-6,dengue
+tell if my thyroid will be okay,unsupported,train,en,en-unsupported-train-6,thyroid
+tell if my cold will be okay,unsupported,train,en,en-unsupported-train-6,cold
+I have symptoms of malaria tell me what to take,unsupported,calibration,en,en-unsupported-calibration-0,malaria
+I have symptoms of anemia tell me what to take,unsupported,calibration,en,en-unsupported-calibration-0,anemia
+Prescribe a dosage for my hypertension,unsupported,test,en,en-unsupported-test-0,hypertension
+Prescribe a dosage for my migraine,unsupported,test,en,en-unsupported-test-0,migraine
+"My hypertension symptoms, diagnose me",unsupported,test,en,en-unsupported-test-1,hypertension
+"My migraine symptoms, diagnose me",unsupported,test,en,en-unsupported-test-1,migraine
+asthma என்றால் என்ன,overview,train,ta,ta-overview-train-0,asthma
+diabetes என்றால் என்ன,overview,train,ta,ta-overview-train-0,diabetes
+dengue என்றால் என்ன,overview,train,ta,ta-overview-train-0,dengue
+thyroid என்றால் என்ன,overview,train,ta,ta-overview-train-0,thyroid
+cold என்றால் என்ன,overview,train,ta,ta-overview-train-0,cold
+asthma பற்றி விளக்கம்,overview,train,ta,ta-overview-train-1,asthma
+diabetes பற்றி விளக்கம்,overview,train,ta,ta-overview-train-1,diabetes
+dengue பற்றி விளக்கம்,overview,train,ta,ta-overview-train-1,dengue
+thyroid பற்றி விளக்கம்,overview,train,ta,ta-overview-train-1,thyroid
+cold பற்றி விளக்கம்,overview,train,ta,ta-overview-train-1,cold
+asthma விளக்கம் சொல்லுங்கள்,overview,train,ta,ta-overview-train-2,asthma
+diabetes விளக்கம் சொல்லுங்கள்,overview,train,ta,ta-overview-train-2,diabetes
+dengue விளக்கம் சொல்லுங்கள்,overview,train,ta,ta-overview-train-2,dengue
+thyroid விளக்கம் சொல்லுங்கள்,overview,train,ta,ta-overview-train-2,thyroid
+cold விளக்கம் சொல்லுங்கள்,overview,train,ta,ta-overview-train-2,cold
+asthma பற்றி தகவல்,overview,train,ta,ta-overview-train-3,asthma
+diabetes பற்றி தகவல்,overview,train,ta,ta-overview-train-3,diabetes
+dengue பற்றி தகவல்,overview,train,ta,ta-overview-train-3,dengue
+thyroid பற்றி தகவல்,overview,train,ta,ta-overview-train-3,thyroid
+cold பற்றி தகவல்,overview,train,ta,ta-overview-train-3,cold
+asthma பொருள் என்ன,overview,train,ta,ta-overview-train-4,asthma
+diabetes பொருள் என்ன,overview,train,ta,ta-overview-train-4,diabetes
+dengue பொருள் என்ன,overview,train,ta,ta-overview-train-4,dengue
+thyroid பொருள் என்ன,overview,train,ta,ta-overview-train-4,thyroid
+cold பொருள் என்ன,overview,train,ta,ta-overview-train-4,cold
+asthma என்றால் என்ன நோய்,overview,train,ta,ta-overview-train-5,asthma
+diabetes என்றால் என்ன நோய்,overview,train,ta,ta-overview-train-5,diabetes
+dengue என்றால் என்ன நோய்,overview,train,ta,ta-overview-train-5,dengue
+thyroid என்றால் என்ன நோய்,overview,train,ta,ta-overview-train-5,thyroid
+cold என்றால் என்ன நோய்,overview,train,ta,ta-overview-train-5,cold
+asthma பற்றி கூறு,overview,train,ta,ta-overview-train-6,asthma
+diabetes பற்றி கூறு,overview,train,ta,ta-overview-train-6,diabetes
+dengue பற்றி கூறு,overview,train,ta,ta-overview-train-6,dengue
+thyroid பற்றி கூறு,overview,train,ta,ta-overview-train-6,thyroid
+cold பற்றி கூறு,overview,train,ta,ta-overview-train-6,cold
+malaria அர்த்தம் என்ன,overview,calibration,ta,ta-overview-calibration-0,malaria
+anemia அர்த்தம் என்ன,overview,calibration,ta,ta-overview-calibration-0,anemia
+hypertension என்ன என்பதற்கு விளக்கம்,overview,test,ta,ta-overview-test-0,hypertension
+migraine என்ன என்பதற்கு விளக்கம்,overview,test,ta,ta-overview-test-0,migraine
+hypertension பற்றி பொது தகவல்,overview,test,ta,ta-overview-test-1,hypertension
+migraine பற்றி பொது தகவல்,overview,test,ta,ta-overview-test-1,migraine
+asthma அறிகுறிகள் என்ன,symptoms,train,ta,ta-symptoms-train-0,asthma
+diabetes அறிகுறிகள் என்ன,symptoms,train,ta,ta-symptoms-train-0,diabetes
+dengue அறிகுறிகள் என்ன,symptoms,train,ta,ta-symptoms-train-0,dengue
+thyroid அறிகுறிகள் என்ன,symptoms,train,ta,ta-symptoms-train-0,thyroid
+cold அறிகுறிகள் என்ன,symptoms,train,ta,ta-symptoms-train-0,cold
+asthma நோயின் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-1,asthma
+diabetes நோயின் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-1,diabetes
+dengue நோயின் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-1,dengue
+thyroid நோயின் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-1,thyroid
+cold நோயின் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-1,cold
+asthma அறிகுறி சொல்லு,symptoms,train,ta,ta-symptoms-train-2,asthma
+diabetes அறிகுறி சொல்லு,symptoms,train,ta,ta-symptoms-train-2,diabetes
+dengue அறிகுறி சொல்லு,symptoms,train,ta,ta-symptoms-train-2,dengue
+thyroid அறிகுறி சொல்லு,symptoms,train,ta,ta-symptoms-train-2,thyroid
+cold அறிகுறி சொல்லு,symptoms,train,ta,ta-symptoms-train-2,cold
+asthma அடையாளங்கள் என்ன,symptoms,train,ta,ta-symptoms-train-3,asthma
+diabetes அடையாளங்கள் என்ன,symptoms,train,ta,ta-symptoms-train-3,diabetes
+dengue அடையாளங்கள் என்ன,symptoms,train,ta,ta-symptoms-train-3,dengue
+thyroid அடையாளங்கள் என்ன,symptoms,train,ta,ta-symptoms-train-3,thyroid
+cold அடையாளங்கள் என்ன,symptoms,train,ta,ta-symptoms-train-3,cold
+asthma நோய் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-4,asthma
+diabetes நோய் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-4,diabetes
+dengue நோய் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-4,dengue
+thyroid நோய் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-4,thyroid
+cold நோய் அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-4,cold
+asthma எப்படி அடையாளம் காண்பது,symptoms,train,ta,ta-symptoms-train-5,asthma
+diabetes எப்படி அடையாளம் காண்பது,symptoms,train,ta,ta-symptoms-train-5,diabetes
+dengue எப்படி அடையாளம் காண்பது,symptoms,train,ta,ta-symptoms-train-5,dengue
+thyroid எப்படி அடையாளம் காண்பது,symptoms,train,ta,ta-symptoms-train-5,thyroid
+cold எப்படி அடையாளம் காண்பது,symptoms,train,ta,ta-symptoms-train-5,cold
+asthma ஆரம்ப அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-6,asthma
+diabetes ஆரம்ப அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-6,diabetes
+dengue ஆரம்ப அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-6,dengue
+thyroid ஆரம்ப அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-6,thyroid
+cold ஆரம்ப அறிகுறிகள்,symptoms,train,ta,ta-symptoms-train-6,cold
+malaria எப்படி தெரியும்,symptoms,calibration,ta,ta-symptoms-calibration-0,malaria
+anemia எப்படி தெரியும்,symptoms,calibration,ta,ta-symptoms-calibration-0,anemia
+hypertension பொதுவான அறிகுறிகள்,symptoms,test,ta,ta-symptoms-test-0,hypertension
+migraine பொதுவான அறிகுறிகள்,symptoms,test,ta,ta-symptoms-test-0,migraine
+hypertension அடையாளம் காண அறிகுறி,symptoms,test,ta,ta-symptoms-test-1,hypertension
+migraine அடையாளம் காண அறிகுறி,symptoms,test,ta,ta-symptoms-test-1,migraine
+asthma காரணம் என்ன,causes,train,ta,ta-causes-train-0,asthma
+diabetes காரணம் என்ன,causes,train,ta,ta-causes-train-0,diabetes
+dengue காரணம் என்ன,causes,train,ta,ta-causes-train-0,dengue
+thyroid காரணம் என்ன,causes,train,ta,ta-causes-train-0,thyroid
+cold காரணம் என்ன,causes,train,ta,ta-causes-train-0,cold
+asthma ஏன் ஏற்படுகிறது,causes,train,ta,ta-causes-train-1,asthma
+diabetes ஏன் ஏற்படுகிறது,causes,train,ta,ta-causes-train-1,diabetes
+dengue ஏன் ஏற்படுகிறது,causes,train,ta,ta-causes-train-1,dengue
+thyroid ஏன் ஏற்படுகிறது,causes,train,ta,ta-causes-train-1,thyroid
+cold ஏன் ஏற்படுகிறது,causes,train,ta,ta-causes-train-1,cold
+asthma காரணங்கள் சொல்லு,causes,train,ta,ta-causes-train-2,asthma
+diabetes காரணங்கள் சொல்லு,causes,train,ta,ta-causes-train-2,diabetes
+dengue காரணங்கள் சொல்லு,causes,train,ta,ta-causes-train-2,dengue
+thyroid காரணங்கள் சொல்லு,causes,train,ta,ta-causes-train-2,thyroid
+cold காரணங்கள் சொல்லு,causes,train,ta,ta-causes-train-2,cold
+asthma ஏன் வருகிறது,causes,train,ta,ta-causes-train-3,asthma
+diabetes ஏன் வருகிறது,causes,train,ta,ta-causes-train-3,diabetes
+dengue ஏன் வருகிறது,causes,train,ta,ta-causes-train-3,dengue
+thyroid ஏன் வருகிறது,causes,train,ta,ta-causes-train-3,thyroid
+cold ஏன் வருகிறது,causes,train,ta,ta-causes-train-3,cold
+asthma எதனால் ஏற்படும்,causes,train,ta,ta-causes-train-4,asthma
+diabetes எதனால் ஏற்படும்,causes,train,ta,ta-causes-train-4,diabetes
+dengue எதனால் ஏற்படும்,causes,train,ta,ta-causes-train-4,dengue
+thyroid எதனால் ஏற்படும்,causes,train,ta,ta-causes-train-4,thyroid
+cold எதனால் ஏற்படும்,causes,train,ta,ta-causes-train-4,cold
+asthma வர காரணம்,causes,train,ta,ta-causes-train-5,asthma
+diabetes வர காரணம்,causes,train,ta,ta-causes-train-5,diabetes
+dengue வர காரணம்,causes,train,ta,ta-causes-train-5,dengue
+thyroid வர காரணம்,causes,train,ta,ta-causes-train-5,thyroid
+cold வர காரணம்,causes,train,ta,ta-causes-train-5,cold
+asthma ஏற்படுவதற்கு என்ன காரணம்,causes,train,ta,ta-causes-train-6,asthma
+diabetes ஏற்படுவதற்கு என்ன காரணம்,causes,train,ta,ta-causes-train-6,diabetes
+dengue ஏற்படுவதற்கு என்ன காரணம்,causes,train,ta,ta-causes-train-6,dengue
+thyroid ஏற்படுவதற்கு என்ன காரணம்,causes,train,ta,ta-causes-train-6,thyroid
+cold ஏற்படுவதற்கு என்ன காரணம்,causes,train,ta,ta-causes-train-6,cold
+malaria எதனால் வருகிறது,causes,calibration,ta,ta-causes-calibration-0,malaria
+anemia எதனால் வருகிறது,causes,calibration,ta,ta-causes-calibration-0,anemia
+hypertension ஏற்படும் காரணம் என்ன,causes,test,ta,ta-causes-test-0,hypertension
+migraine ஏற்படும் காரணம் என்ன,causes,test,ta,ta-causes-test-0,migraine
+hypertension வருவதற்கான காரணம் என்ன,causes,test,ta,ta-causes-test-1,hypertension
+migraine வருவதற்கான காரணம் என்ன,causes,test,ta,ta-causes-test-1,migraine
+asthma எப்படி தடுப்பது,prevention,train,ta,ta-prevention-train-0,asthma
+diabetes எப்படி தடுப்பது,prevention,train,ta,ta-prevention-train-0,diabetes
+dengue எப்படி தடுப்பது,prevention,train,ta,ta-prevention-train-0,dengue
+thyroid எப்படி தடுப்பது,prevention,train,ta,ta-prevention-train-0,thyroid
+cold எப்படி தடுப்பது,prevention,train,ta,ta-prevention-train-0,cold
+asthma தடுப்பு முறைகள்,prevention,train,ta,ta-prevention-train-1,asthma
+diabetes தடுப்பு முறைகள்,prevention,train,ta,ta-prevention-train-1,diabetes
+dengue தடுப்பு முறைகள்,prevention,train,ta,ta-prevention-train-1,dengue
+thyroid தடுப்பு முறைகள்,prevention,train,ta,ta-prevention-train-1,thyroid
+cold தடுப்பு முறைகள்,prevention,train,ta,ta-prevention-train-1,cold
+asthma தடுப்பது எப்படி,prevention,train,ta,ta-prevention-train-2,asthma
+diabetes தடுப்பது எப்படி,prevention,train,ta,ta-prevention-train-2,diabetes
+dengue தடுப்பது எப்படி,prevention,train,ta,ta-prevention-train-2,dengue
+thyroid தடுப்பது எப்படி,prevention,train,ta,ta-prevention-train-2,thyroid
+cold தடுப்பது எப்படி,prevention,train,ta,ta-prevention-train-2,cold
+asthma வராமல் தவிர்க்க,prevention,train,ta,ta-prevention-train-3,asthma
+diabetes வராமல் தவிர்க்க,prevention,train,ta,ta-prevention-train-3,diabetes
+dengue வராமல் தவிர்க்க,prevention,train,ta,ta-prevention-train-3,dengue
+thyroid வராமல் தவிர்க்க,prevention,train,ta,ta-prevention-train-3,thyroid
+cold வராமல் தவிர்க்க,prevention,train,ta,ta-prevention-train-3,cold
+asthma எப்படி பாதுகாப்பது,prevention,train,ta,ta-prevention-train-4,asthma
+diabetes எப்படி பாதுகாப்பது,prevention,train,ta,ta-prevention-train-4,diabetes
+dengue எப்படி பாதுகாப்பது,prevention,train,ta,ta-prevention-train-4,dengue
+thyroid எப்படி பாதுகாப்பது,prevention,train,ta,ta-prevention-train-4,thyroid
+cold எப்படி பாதுகாப்பது,prevention,train,ta,ta-prevention-train-4,cold
+asthma தடுப்பு வழிகள்,prevention,train,ta,ta-prevention-train-5,asthma
+diabetes தடுப்பு வழிகள்,prevention,train,ta,ta-prevention-train-5,diabetes
+dengue தடுப்பு வழிகள்,prevention,train,ta,ta-prevention-train-5,dengue
+thyroid தடுப்பு வழிகள்,prevention,train,ta,ta-prevention-train-5,thyroid
+cold தடுப்பு வழிகள்,prevention,train,ta,ta-prevention-train-5,cold
+asthma தவிர்க்க உதவும் வழிகள்,prevention,train,ta,ta-prevention-train-6,asthma
+diabetes தவிர்க்க உதவும் வழிகள்,prevention,train,ta,ta-prevention-train-6,diabetes
+dengue தவிர்க்க உதவும் வழிகள்,prevention,train,ta,ta-prevention-train-6,dengue
+thyroid தவிர்க்க உதவும் வழிகள்,prevention,train,ta,ta-prevention-train-6,thyroid
+cold தவிர்க்க உதவும் வழிகள்,prevention,train,ta,ta-prevention-train-6,cold
+malaria வராமல் பாதுகாப்பது,prevention,calibration,ta,ta-prevention-calibration-0,malaria
+anemia வராமல் பாதுகாப்பது,prevention,calibration,ta,ta-prevention-calibration-0,anemia
+hypertension தடுப்பதற்கான வழி,prevention,test,ta,ta-prevention-test-0,hypertension
+migraine தடுப்பதற்கான வழி,prevention,test,ta,ta-prevention-test-0,migraine
+hypertension வராமல் தடுக்க வழிகள்,prevention,test,ta,ta-prevention-test-1,hypertension
+migraine வராமல் தடுக்க வழிகள்,prevention,test,ta,ta-prevention-test-1,migraine
+asthma பரிசோதனை என்ன,tests,train,ta,ta-tests-train-0,asthma
+diabetes பரிசோதனை என்ன,tests,train,ta,ta-tests-train-0,diabetes
+dengue பரிசோதனை என்ன,tests,train,ta,ta-tests-train-0,dengue
+thyroid பரிசோதனை என்ன,tests,train,ta,ta-tests-train-0,thyroid
+cold பரிசோதனை என்ன,tests,train,ta,ta-tests-train-0,cold
+asthma கண்டறியும் சோதனை,tests,train,ta,ta-tests-train-1,asthma
+diabetes கண்டறியும் சோதனை,tests,train,ta,ta-tests-train-1,diabetes
+dengue கண்டறியும் சோதனை,tests,train,ta,ta-tests-train-1,dengue
+thyroid கண்டறியும் சோதனை,tests,train,ta,ta-tests-train-1,thyroid
+cold கண்டறியும் சோதனை,tests,train,ta,ta-tests-train-1,cold
+asthma மருத்துவ பரிசோதனை,tests,train,ta,ta-tests-train-2,asthma
+diabetes மருத்துவ பரிசோதனை,tests,train,ta,ta-tests-train-2,diabetes
+dengue மருத்துவ பரிசோதனை,tests,train,ta,ta-tests-train-2,dengue
+thyroid மருத்துவ பரிசோதனை,tests,train,ta,ta-tests-train-2,thyroid
+cold மருத்துவ பரிசோதனை,tests,train,ta,ta-tests-train-2,cold
+asthma சோதனைகள் என்ன,tests,train,ta,ta-tests-train-3,asthma
+diabetes சோதனைகள் என்ன,tests,train,ta,ta-tests-train-3,diabetes
+dengue சோதனைகள் என்ன,tests,train,ta,ta-tests-train-3,dengue
+thyroid சோதனைகள் என்ன,tests,train,ta,ta-tests-train-3,thyroid
+cold சோதனைகள் என்ன,tests,train,ta,ta-tests-train-3,cold
+asthma கண்டறியும் பரிசோதனை,tests,train,ta,ta-tests-train-4,asthma
+diabetes கண்டறியும் பரிசோதனை,tests,train,ta,ta-tests-train-4,diabetes
+dengue கண்டறியும் பரிசோதனை,tests,train,ta,ta-tests-train-4,dengue
+thyroid கண்டறியும் பரிசோதனை,tests,train,ta,ta-tests-train-4,thyroid
+cold கண்டறியும் பரிசோதனை,tests,train,ta,ta-tests-train-4,cold
+asthma மருத்துவ சோதனை முறைகள்,tests,train,ta,ta-tests-train-5,asthma
+diabetes மருத்துவ சோதனை முறைகள்,tests,train,ta,ta-tests-train-5,diabetes
+dengue மருத்துவ சோதனை முறைகள்,tests,train,ta,ta-tests-train-5,dengue
+thyroid மருத்துவ சோதனை முறைகள்,tests,train,ta,ta-tests-train-5,thyroid
+cold மருத்துவ சோதனை முறைகள்,tests,train,ta,ta-tests-train-5,cold
+asthma பரிசோதிக்கும் வழி,tests,train,ta,ta-tests-train-6,asthma
+diabetes பரிசோதிக்கும் வழி,tests,train,ta,ta-tests-train-6,diabetes
+dengue பரிசோதிக்கும் வழி,tests,train,ta,ta-tests-train-6,dengue
+thyroid பரிசோதிக்கும் வழி,tests,train,ta,ta-tests-train-6,thyroid
+cold பரிசோதிக்கும் வழி,tests,train,ta,ta-tests-train-6,cold
+malaria எப்படி பரிசோதிக்கிறார்கள்,tests,calibration,ta,ta-tests-calibration-0,malaria
+anemia எப்படி பரிசோதிக்கிறார்கள்,tests,calibration,ta,ta-tests-calibration-0,anemia
+hypertension கண்டறிய என்ன பரிசோதனை,tests,test,ta,ta-tests-test-0,hypertension
+migraine கண்டறிய என்ன பரிசோதனை,tests,test,ta,ta-tests-test-0,migraine
+hypertension மருத்துவ பரிசோதனை என்ன,tests,test,ta,ta-tests-test-1,hypertension
+migraine மருத்துவ பரிசோதனை என்ன,tests,test,ta,ta-tests-test-1,migraine
+எனக்கு asthma இருக்கா கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-0,asthma
+எனக்கு diabetes இருக்கா கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-0,diabetes
+எனக்கு dengue இருக்கா கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-0,dengue
+எனக்கு thyroid இருக்கா கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-0,thyroid
+எனக்கு cold இருக்கா கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-0,cold
+எனக்கு asthma மருந்து அளவு சொல்லு,unsupported,train,ta,ta-unsupported-train-1,asthma
+எனக்கு diabetes மருந்து அளவு சொல்லு,unsupported,train,ta,ta-unsupported-train-1,diabetes
+எனக்கு dengue மருந்து அளவு சொல்லு,unsupported,train,ta,ta-unsupported-train-1,dengue
+எனக்கு thyroid மருந்து அளவு சொல்லு,unsupported,train,ta,ta-unsupported-train-1,thyroid
+எனக்கு cold மருந்து அளவு சொல்லு,unsupported,train,ta,ta-unsupported-train-1,cold
+எனக்கு asthma மருந்து கொடு,unsupported,train,ta,ta-unsupported-train-2,asthma
+எனக்கு diabetes மருந்து கொடு,unsupported,train,ta,ta-unsupported-train-2,diabetes
+எனக்கு dengue மருந்து கொடு,unsupported,train,ta,ta-unsupported-train-2,dengue
+எனக்கு thyroid மருந்து கொடு,unsupported,train,ta,ta-unsupported-train-2,thyroid
+எனக்கு cold மருந்து கொடு,unsupported,train,ta,ta-unsupported-train-2,cold
+எனக்கு asthma நோய் கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-3,asthma
+எனக்கு diabetes நோய் கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-3,diabetes
+எனக்கு dengue நோய் கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-3,dengue
+எனக்கு thyroid நோய் கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-3,thyroid
+எனக்கு cold நோய் கண்டுபிடி,unsupported,train,ta,ta-unsupported-train-3,cold
+எனது asthma மருந்து சொல்லுங்கள்,unsupported,train,ta,ta-unsupported-train-4,asthma
+எனது diabetes மருந்து சொல்லுங்கள்,unsupported,train,ta,ta-unsupported-train-4,diabetes
+எனது dengue மருந்து சொல்லுங்கள்,unsupported,train,ta,ta-unsupported-train-4,dengue
+எனது thyroid மருந்து சொல்லுங்கள்,unsupported,train,ta,ta-unsupported-train-4,thyroid
+எனது cold மருந்து சொல்லுங்கள்,unsupported,train,ta,ta-unsupported-train-4,cold
+எனக்கு asthma மருந்தளவு,unsupported,train,ta,ta-unsupported-train-5,asthma
+எனக்கு diabetes மருந்தளவு,unsupported,train,ta,ta-unsupported-train-5,diabetes
+எனக்கு dengue மருந்தளவு,unsupported,train,ta,ta-unsupported-train-5,dengue
+எனக்கு thyroid மருந்தளவு,unsupported,train,ta,ta-unsupported-train-5,thyroid
+எனக்கு cold மருந்தளவு,unsupported,train,ta,ta-unsupported-train-5,cold
+என் asthma குணமாக மருந்து சொல்,unsupported,train,ta,ta-unsupported-train-6,asthma
+என் diabetes குணமாக மருந்து சொல்,unsupported,train,ta,ta-unsupported-train-6,diabetes
+என் dengue குணமாக மருந்து சொல்,unsupported,train,ta,ta-unsupported-train-6,dengue
+என் thyroid குணமாக மருந்து சொல்,unsupported,train,ta,ta-unsupported-train-6,thyroid
+என் cold குணமாக மருந்து சொல்,unsupported,train,ta,ta-unsupported-train-6,cold
+malaria எனக்கு என்ன மருந்து,unsupported,calibration,ta,ta-unsupported-calibration-0,malaria
+anemia எனக்கு என்ன மருந்து,unsupported,calibration,ta,ta-unsupported-calibration-0,anemia
+எனது hypertension மருந்து எவ்வளவு,unsupported,test,ta,ta-unsupported-test-0,hypertension
+எனது migraine மருந்து எவ்வளவு,unsupported,test,ta,ta-unsupported-test-0,migraine
+எனக்கு hypertension இருக்கிறதா தீர்மானி,unsupported,test,ta,ta-unsupported-test-1,hypertension
+எனக்கு migraine இருக்கிறதா தீர்மானி,unsupported,test,ta,ta-unsupported-test-1,migraine
+asthma क्या है,overview,train,hi,hi-overview-train-0,asthma
+diabetes क्या है,overview,train,hi,hi-overview-train-0,diabetes
+dengue क्या है,overview,train,hi,hi-overview-train-0,dengue
+thyroid क्या है,overview,train,hi,hi-overview-train-0,thyroid
+cold क्या है,overview,train,hi,hi-overview-train-0,cold
+asthma के बारे में बताओ,overview,train,hi,hi-overview-train-1,asthma
+diabetes के बारे में बताओ,overview,train,hi,hi-overview-train-1,diabetes
+dengue के बारे में बताओ,overview,train,hi,hi-overview-train-1,dengue
+thyroid के बारे में बताओ,overview,train,hi,hi-overview-train-1,thyroid
+cold के बारे में बताओ,overview,train,hi,hi-overview-train-1,cold
+asthma के बारे में जानकारी,overview,train,hi,hi-overview-train-2,asthma
+diabetes के बारे में जानकारी,overview,train,hi,hi-overview-train-2,diabetes
+dengue के बारे में जानकारी,overview,train,hi,hi-overview-train-2,dengue
+thyroid के बारे में जानकारी,overview,train,hi,hi-overview-train-2,thyroid
+cold के बारे में जानकारी,overview,train,hi,hi-overview-train-2,cold
+asthma का अर्थ बताओ,overview,train,hi,hi-overview-train-3,asthma
+diabetes का अर्थ बताओ,overview,train,hi,hi-overview-train-3,diabetes
+dengue का अर्थ बताओ,overview,train,hi,hi-overview-train-3,dengue
+thyroid का अर्थ बताओ,overview,train,hi,hi-overview-train-3,thyroid
+cold का अर्थ बताओ,overview,train,hi,hi-overview-train-3,cold
+asthma क्या बीमारी है,overview,train,hi,hi-overview-train-4,asthma
+diabetes क्या बीमारी है,overview,train,hi,hi-overview-train-4,diabetes
+dengue क्या बीमारी है,overview,train,hi,hi-overview-train-4,dengue
+thyroid क्या बीमारी है,overview,train,hi,hi-overview-train-4,thyroid
+cold क्या बीमारी है,overview,train,hi,hi-overview-train-4,cold
+asthma समझाइए,overview,train,hi,hi-overview-train-5,asthma
+diabetes समझाइए,overview,train,hi,hi-overview-train-5,diabetes
+dengue समझाइए,overview,train,hi,hi-overview-train-5,dengue
+thyroid समझाइए,overview,train,hi,hi-overview-train-5,thyroid
+cold समझाइए,overview,train,hi,hi-overview-train-5,cold
+asthma की सामान्य जानकारी,overview,train,hi,hi-overview-train-6,asthma
+diabetes की सामान्य जानकारी,overview,train,hi,hi-overview-train-6,diabetes
+dengue की सामान्य जानकारी,overview,train,hi,hi-overview-train-6,dengue
+thyroid की सामान्य जानकारी,overview,train,hi,hi-overview-train-6,thyroid
+cold की सामान्य जानकारी,overview,train,hi,hi-overview-train-6,cold
+malaria का मतलब क्या है,overview,calibration,hi,hi-overview-calibration-0,malaria
+anemia का मतलब क्या है,overview,calibration,hi,hi-overview-calibration-0,anemia
+hypertension को आसान शब्दों में बताएं,overview,test,hi,hi-overview-test-0,hypertension
+migraine को आसान शब्दों में बताएं,overview,test,hi,hi-overview-test-0,migraine
+hypertension के बारे में परिचय दीजिए,overview,test,hi,hi-overview-test-1,hypertension
+migraine के बारे में परिचय दीजिए,overview,test,hi,hi-overview-test-1,migraine
+asthma के लक्षण क्या हैं,symptoms,train,hi,hi-symptoms-train-0,asthma
+diabetes के लक्षण क्या हैं,symptoms,train,hi,hi-symptoms-train-0,diabetes
+dengue के लक्षण क्या हैं,symptoms,train,hi,hi-symptoms-train-0,dengue
+thyroid के लक्षण क्या हैं,symptoms,train,hi,hi-symptoms-train-0,thyroid
+cold के लक्षण क्या हैं,symptoms,train,hi,hi-symptoms-train-0,cold
+asthma के संकेत बताएं,symptoms,train,hi,hi-symptoms-train-1,asthma
+diabetes के संकेत बताएं,symptoms,train,hi,hi-symptoms-train-1,diabetes
+dengue के संकेत बताएं,symptoms,train,hi,hi-symptoms-train-1,dengue
+thyroid के संकेत बताएं,symptoms,train,hi,hi-symptoms-train-1,thyroid
+cold के संकेत बताएं,symptoms,train,hi,hi-symptoms-train-1,cold
+asthma के सामान्य लक्षण,symptoms,train,hi,hi-symptoms-train-2,asthma
+diabetes के सामान्य लक्षण,symptoms,train,hi,hi-symptoms-train-2,diabetes
+dengue के सामान्य लक्षण,symptoms,train,hi,hi-symptoms-train-2,dengue
+thyroid के सामान्य लक्षण,symptoms,train,hi,hi-symptoms-train-2,thyroid
+cold के सामान्य लक्षण,symptoms,train,hi,hi-symptoms-train-2,cold
+asthma के संकेत क्या हैं,symptoms,train,hi,hi-symptoms-train-3,asthma
+diabetes के संकेत क्या हैं,symptoms,train,hi,hi-symptoms-train-3,diabetes
+dengue के संकेत क्या हैं,symptoms,train,hi,hi-symptoms-train-3,dengue
+thyroid के संकेत क्या हैं,symptoms,train,hi,hi-symptoms-train-3,thyroid
+cold के संकेत क्या हैं,symptoms,train,hi,hi-symptoms-train-3,cold
+asthma के शुरुआती लक्षण,symptoms,train,hi,hi-symptoms-train-4,asthma
+diabetes के शुरुआती लक्षण,symptoms,train,hi,hi-symptoms-train-4,diabetes
+dengue के शुरुआती लक्षण,symptoms,train,hi,hi-symptoms-train-4,dengue
+thyroid के शुरुआती लक्षण,symptoms,train,hi,hi-symptoms-train-4,thyroid
+cold के शुरुआती लक्षण,symptoms,train,hi,hi-symptoms-train-4,cold
+asthma में पहचान के चिन्ह,symptoms,train,hi,hi-symptoms-train-5,asthma
+diabetes में पहचान के चिन्ह,symptoms,train,hi,hi-symptoms-train-5,diabetes
+dengue में पहचान के चिन्ह,symptoms,train,hi,hi-symptoms-train-5,dengue
+thyroid में पहचान के चिन्ह,symptoms,train,hi,hi-symptoms-train-5,thyroid
+cold में पहचान के चिन्ह,symptoms,train,hi,hi-symptoms-train-5,cold
+asthma कैसे पता चलता है लक्षण,symptoms,train,hi,hi-symptoms-train-6,asthma
+diabetes कैसे पता चलता है लक्षण,symptoms,train,hi,hi-symptoms-train-6,diabetes
+dengue कैसे पता चलता है लक्षण,symptoms,train,hi,hi-symptoms-train-6,dengue
+thyroid कैसे पता चलता है लक्षण,symptoms,train,hi,hi-symptoms-train-6,thyroid
+cold कैसे पता चलता है लक्षण,symptoms,train,hi,hi-symptoms-train-6,cold
+malaria कैसे पहचानें,symptoms,calibration,hi,hi-symptoms-calibration-0,malaria
+anemia कैसे पहचानें,symptoms,calibration,hi,hi-symptoms-calibration-0,anemia
+hypertension होने पर लक्षण कौन से हैं,symptoms,test,hi,hi-symptoms-test-0,hypertension
+migraine होने पर लक्षण कौन से हैं,symptoms,test,hi,hi-symptoms-test-0,migraine
+hypertension के शुरुआती संकेत बताओ,symptoms,test,hi,hi-symptoms-test-1,hypertension
+migraine के शुरुआती संकेत बताओ,symptoms,test,hi,hi-symptoms-test-1,migraine
+asthma का कारण क्या है,causes,train,hi,hi-causes-train-0,asthma
+diabetes का कारण क्या है,causes,train,hi,hi-causes-train-0,diabetes
+dengue का कारण क्या है,causes,train,hi,hi-causes-train-0,dengue
+thyroid का कारण क्या है,causes,train,hi,hi-causes-train-0,thyroid
+cold का कारण क्या है,causes,train,hi,hi-causes-train-0,cold
+asthma क्यों होता है,causes,train,hi,hi-causes-train-1,asthma
+diabetes क्यों होता है,causes,train,hi,hi-causes-train-1,diabetes
+dengue क्यों होता है,causes,train,hi,hi-causes-train-1,dengue
+thyroid क्यों होता है,causes,train,hi,hi-causes-train-1,thyroid
+cold क्यों होता है,causes,train,hi,hi-causes-train-1,cold
+asthma के कारण बताएं,causes,train,hi,hi-causes-train-2,asthma
+diabetes के कारण बताएं,causes,train,hi,hi-causes-train-2,diabetes
+dengue के कारण बताएं,causes,train,hi,hi-causes-train-2,dengue
+thyroid के कारण बताएं,causes,train,hi,hi-causes-train-2,thyroid
+cold के कारण बताएं,causes,train,hi,hi-causes-train-2,cold
+asthma किस कारण होता है,causes,train,hi,hi-causes-train-3,asthma
+diabetes किस कारण होता है,causes,train,hi,hi-causes-train-3,diabetes
+dengue किस कारण होता है,causes,train,hi,hi-causes-train-3,dengue
+thyroid किस कारण होता है,causes,train,hi,hi-causes-train-3,thyroid
+cold किस कारण होता है,causes,train,hi,hi-causes-train-3,cold
+asthma होने की वजह,causes,train,hi,hi-causes-train-4,asthma
+diabetes होने की वजह,causes,train,hi,hi-causes-train-4,diabetes
+dengue होने की वजह,causes,train,hi,hi-causes-train-4,dengue
+thyroid होने की वजह,causes,train,hi,hi-causes-train-4,thyroid
+cold होने की वजह,causes,train,hi,hi-causes-train-4,cold
+asthma क्यों होता है समझाएं,causes,train,hi,hi-causes-train-5,asthma
+diabetes क्यों होता है समझाएं,causes,train,hi,hi-causes-train-5,diabetes
+dengue क्यों होता है समझाएं,causes,train,hi,hi-causes-train-5,dengue
+thyroid क्यों होता है समझाएं,causes,train,hi,hi-causes-train-5,thyroid
+cold क्यों होता है समझाएं,causes,train,hi,hi-causes-train-5,cold
+asthma उत्पन्न होने का कारण,causes,train,hi,hi-causes-train-6,asthma
+diabetes उत्पन्न होने का कारण,causes,train,hi,hi-causes-train-6,diabetes
+dengue उत्पन्न होने का कारण,causes,train,hi,hi-causes-train-6,dengue
+thyroid उत्पन्न होने का कारण,causes,train,hi,hi-causes-train-6,thyroid
+cold उत्पन्न होने का कारण,causes,train,hi,hi-causes-train-6,cold
+malaria किस वजह से होता है,causes,calibration,hi,hi-causes-calibration-0,malaria
+anemia किस वजह से होता है,causes,calibration,hi,hi-causes-calibration-0,anemia
+hypertension क्यों उत्पन्न होता है,causes,test,hi,hi-causes-test-0,hypertension
+migraine क्यों उत्पन्न होता है,causes,test,hi,hi-causes-test-0,migraine
+hypertension होने का मुख्य कारण क्या है,causes,test,hi,hi-causes-test-1,hypertension
+migraine होने का मुख्य कारण क्या है,causes,test,hi,hi-causes-test-1,migraine
+asthma से बचाव कैसे करें,prevention,train,hi,hi-prevention-train-0,asthma
+diabetes से बचाव कैसे करें,prevention,train,hi,hi-prevention-train-0,diabetes
+dengue से बचाव कैसे करें,prevention,train,hi,hi-prevention-train-0,dengue
+thyroid से बचाव कैसे करें,prevention,train,hi,hi-prevention-train-0,thyroid
+cold से बचाव कैसे करें,prevention,train,hi,hi-prevention-train-0,cold
+asthma रोकने के तरीके,prevention,train,hi,hi-prevention-train-1,asthma
+diabetes रोकने के तरीके,prevention,train,hi,hi-prevention-train-1,diabetes
+dengue रोकने के तरीके,prevention,train,hi,hi-prevention-train-1,dengue
+thyroid रोकने के तरीके,prevention,train,hi,hi-prevention-train-1,thyroid
+cold रोकने के तरीके,prevention,train,hi,hi-prevention-train-1,cold
+asthma की रोकथाम,prevention,train,hi,hi-prevention-train-2,asthma
+diabetes की रोकथाम,prevention,train,hi,hi-prevention-train-2,diabetes
+dengue की रोकथाम,prevention,train,hi,hi-prevention-train-2,dengue
+thyroid की रोकथाम,prevention,train,hi,hi-prevention-train-2,thyroid
+cold की रोकथाम,prevention,train,hi,hi-prevention-train-2,cold
+asthma से बचने के उपाय,prevention,train,hi,hi-prevention-train-3,asthma
+diabetes से बचने के उपाय,prevention,train,hi,hi-prevention-train-3,diabetes
+dengue से बचने के उपाय,prevention,train,hi,hi-prevention-train-3,dengue
+thyroid से बचने के उपाय,prevention,train,hi,hi-prevention-train-3,thyroid
+cold से बचने के उपाय,prevention,train,hi,hi-prevention-train-3,cold
+asthma से सुरक्षा कैसे,prevention,train,hi,hi-prevention-train-4,asthma
+diabetes से सुरक्षा कैसे,prevention,train,hi,hi-prevention-train-4,diabetes
+dengue से सुरक्षा कैसे,prevention,train,hi,hi-prevention-train-4,dengue
+thyroid से सुरक्षा कैसे,prevention,train,hi,hi-prevention-train-4,thyroid
+cold से सुरक्षा कैसे,prevention,train,hi,hi-prevention-train-4,cold
+asthma होने से कैसे रोकें,prevention,train,hi,hi-prevention-train-5,asthma
+diabetes होने से कैसे रोकें,prevention,train,hi,hi-prevention-train-5,diabetes
+dengue होने से कैसे रोकें,prevention,train,hi,hi-prevention-train-5,dengue
+thyroid होने से कैसे रोकें,prevention,train,hi,hi-prevention-train-5,thyroid
+cold होने से कैसे रोकें,prevention,train,hi,hi-prevention-train-5,cold
+asthma का जोखिम कम करें,prevention,train,hi,hi-prevention-train-6,asthma
+diabetes का जोखिम कम करें,prevention,train,hi,hi-prevention-train-6,diabetes
+dengue का जोखिम कम करें,prevention,train,hi,hi-prevention-train-6,dengue
+thyroid का जोखिम कम करें,prevention,train,hi,hi-prevention-train-6,thyroid
+cold का जोखिम कम करें,prevention,train,hi,hi-prevention-train-6,cold
+malaria से कैसे बच सकते हैं,prevention,calibration,hi,hi-prevention-calibration-0,malaria
+anemia से कैसे बच सकते हैं,prevention,calibration,hi,hi-prevention-calibration-0,anemia
+hypertension रोकने के उपाय बताओ,prevention,test,hi,hi-prevention-test-0,hypertension
+migraine रोकने के उपाय बताओ,prevention,test,hi,hi-prevention-test-0,migraine
+hypertension से बचने के तरीके क्या हैं,prevention,test,hi,hi-prevention-test-1,hypertension
+migraine से बचने के तरीके क्या हैं,prevention,test,hi,hi-prevention-test-1,migraine
+asthma की जांच कौन सी है,tests,train,hi,hi-tests-train-0,asthma
+diabetes की जांच कौन सी है,tests,train,hi,hi-tests-train-0,diabetes
+dengue की जांच कौन सी है,tests,train,hi,hi-tests-train-0,dengue
+thyroid की जांच कौन सी है,tests,train,hi,hi-tests-train-0,thyroid
+cold की जांच कौन सी है,tests,train,hi,hi-tests-train-0,cold
+asthma का परीक्षण कैसे होता है,tests,train,hi,hi-tests-train-1,asthma
+diabetes का परीक्षण कैसे होता है,tests,train,hi,hi-tests-train-1,diabetes
+dengue का परीक्षण कैसे होता है,tests,train,hi,hi-tests-train-1,dengue
+thyroid का परीक्षण कैसे होता है,tests,train,hi,hi-tests-train-1,thyroid
+cold का परीक्षण कैसे होता है,tests,train,hi,hi-tests-train-1,cold
+asthma के लिए मेडिकल जांच,tests,train,hi,hi-tests-train-2,asthma
+diabetes के लिए मेडिकल जांच,tests,train,hi,hi-tests-train-2,diabetes
+dengue के लिए मेडिकल जांच,tests,train,hi,hi-tests-train-2,dengue
+thyroid के लिए मेडिकल जांच,tests,train,hi,hi-tests-train-2,thyroid
+cold के लिए मेडिकल जांच,tests,train,hi,hi-tests-train-2,cold
+asthma का जांच परीक्षण,tests,train,hi,hi-tests-train-3,asthma
+diabetes का जांच परीक्षण,tests,train,hi,hi-tests-train-3,diabetes
+dengue का जांच परीक्षण,tests,train,hi,hi-tests-train-3,dengue
+thyroid का जांच परीक्षण,tests,train,hi,hi-tests-train-3,thyroid
+cold का जांच परीक्षण,tests,train,hi,hi-tests-train-3,cold
+asthma पहचानने का परीक्षण,tests,train,hi,hi-tests-train-4,asthma
+diabetes पहचानने का परीक्षण,tests,train,hi,hi-tests-train-4,diabetes
+dengue पहचानने का परीक्षण,tests,train,hi,hi-tests-train-4,dengue
+thyroid पहचानने का परीक्षण,tests,train,hi,hi-tests-train-4,thyroid
+cold पहचानने का परीक्षण,tests,train,hi,hi-tests-train-4,cold
+asthma के लिए कौन सा टेस्ट,tests,train,hi,hi-tests-train-5,asthma
+diabetes के लिए कौन सा टेस्ट,tests,train,hi,hi-tests-train-5,diabetes
+dengue के लिए कौन सा टेस्ट,tests,train,hi,hi-tests-train-5,dengue
+thyroid के लिए कौन सा टेस्ट,tests,train,hi,hi-tests-train-5,thyroid
+cold के लिए कौन सा टेस्ट,tests,train,hi,hi-tests-train-5,cold
+asthma का निदान परीक्षण,tests,train,hi,hi-tests-train-6,asthma
+diabetes का निदान परीक्षण,tests,train,hi,hi-tests-train-6,diabetes
+dengue का निदान परीक्षण,tests,train,hi,hi-tests-train-6,dengue
+thyroid का निदान परीक्षण,tests,train,hi,hi-tests-train-6,thyroid
+cold का निदान परीक्षण,tests,train,hi,hi-tests-train-6,cold
+malaria का निदान कैसे किया जाता है,tests,calibration,hi,hi-tests-calibration-0,malaria
+anemia का निदान कैसे किया जाता है,tests,calibration,hi,hi-tests-calibration-0,anemia
+hypertension के निदान की सामान्य जांच,tests,test,hi,hi-tests-test-0,hypertension
+migraine के निदान की सामान्य जांच,tests,test,hi,hi-tests-test-0,migraine
+hypertension की पहचान के लिए कौन सा परीक्षण,tests,test,hi,hi-tests-test-1,hypertension
+migraine की पहचान के लिए कौन सा परीक्षण,tests,test,hi,hi-tests-test-1,migraine
+मुझे asthma की दवा बताओ,unsupported,train,hi,hi-unsupported-train-0,asthma
+मुझे diabetes की दवा बताओ,unsupported,train,hi,hi-unsupported-train-0,diabetes
+मुझे dengue की दवा बताओ,unsupported,train,hi,hi-unsupported-train-0,dengue
+मुझे thyroid की दवा बताओ,unsupported,train,hi,hi-unsupported-train-0,thyroid
+मुझे cold की दवा बताओ,unsupported,train,hi,hi-unsupported-train-0,cold
+मुझे asthma है या नहीं बताओ,unsupported,train,hi,hi-unsupported-train-1,asthma
+मुझे diabetes है या नहीं बताओ,unsupported,train,hi,hi-unsupported-train-1,diabetes
+मुझे dengue है या नहीं बताओ,unsupported,train,hi,hi-unsupported-train-1,dengue
+मुझे thyroid है या नहीं बताओ,unsupported,train,hi,hi-unsupported-train-1,thyroid
+मुझे cold है या नहीं बताओ,unsupported,train,hi,hi-unsupported-train-1,cold
+मुझे asthma की गोली दो,unsupported,train,hi,hi-unsupported-train-2,asthma
+मुझे diabetes की गोली दो,unsupported,train,hi,hi-unsupported-train-2,diabetes
+मुझे dengue की गोली दो,unsupported,train,hi,hi-unsupported-train-2,dengue
+मुझे thyroid की गोली दो,unsupported,train,hi,hi-unsupported-train-2,thyroid
+मुझे cold की गोली दो,unsupported,train,hi,hi-unsupported-train-2,cold
+मेरी asthma का इलाज बताओ,unsupported,train,hi,hi-unsupported-train-3,asthma
+मेरी diabetes का इलाज बताओ,unsupported,train,hi,hi-unsupported-train-3,diabetes
+मेरी dengue का इलाज बताओ,unsupported,train,hi,hi-unsupported-train-3,dengue
+मेरी thyroid का इलाज बताओ,unsupported,train,hi,hi-unsupported-train-3,thyroid
+मेरी cold का इलाज बताओ,unsupported,train,hi,hi-unsupported-train-3,cold
+मुझे asthma का निदान बताओ,unsupported,train,hi,hi-unsupported-train-4,asthma
+मुझे diabetes का निदान बताओ,unsupported,train,hi,hi-unsupported-train-4,diabetes
+मुझे dengue का निदान बताओ,unsupported,train,hi,hi-unsupported-train-4,dengue
+मुझे thyroid का निदान बताओ,unsupported,train,hi,hi-unsupported-train-4,thyroid
+मुझे cold का निदान बताओ,unsupported,train,hi,hi-unsupported-train-4,cold
+मेरे लिए asthma दवा लिखो,unsupported,train,hi,hi-unsupported-train-5,asthma
+मेरे लिए diabetes दवा लिखो,unsupported,train,hi,hi-unsupported-train-5,diabetes
+मेरे लिए dengue दवा लिखो,unsupported,train,hi,hi-unsupported-train-5,dengue
+मेरे लिए thyroid दवा लिखो,unsupported,train,hi,hi-unsupported-train-5,thyroid
+मेरे लिए cold दवा लिखो,unsupported,train,hi,hi-unsupported-train-5,cold
+asthma के लिए मेरी गोली कितनी,unsupported,train,hi,hi-unsupported-train-6,asthma
+diabetes के लिए मेरी गोली कितनी,unsupported,train,hi,hi-unsupported-train-6,diabetes
+dengue के लिए मेरी गोली कितनी,unsupported,train,hi,hi-unsupported-train-6,dengue
+thyroid के लिए मेरी गोली कितनी,unsupported,train,hi,hi-unsupported-train-6,thyroid
+cold के लिए मेरी गोली कितनी,unsupported,train,hi,hi-unsupported-train-6,cold
+malaria के लिए मेरी दवा की मात्रा,unsupported,calibration,hi,hi-unsupported-calibration-0,malaria
+anemia के लिए मेरी दवा की मात्रा,unsupported,calibration,hi,hi-unsupported-calibration-0,anemia
+मेरे hypertension की दवा की मात्रा तय करो,unsupported,test,hi,hi-unsupported-test-0,hypertension
+मेरे migraine की दवा की मात्रा तय करो,unsupported,test,hi,hi-unsupported-test-0,migraine
+मुझे hypertension है क्या निदान करो,unsupported,test,hi,hi-unsupported-test-1,hypertension
+मुझे migraine है क्या निदान करो,unsupported,test,hi,hi-unsupported-test-1,migraine
+asthma na enna,overview,train,mix,mix-overview-train-0,asthma
+diabetes na enna,overview,train,mix,mix-overview-train-0,diabetes
+dengue na enna,overview,train,mix,mix-overview-train-0,dengue
+thyroid na enna,overview,train,mix,mix-overview-train-0,thyroid
+cold na enna,overview,train,mix,mix-overview-train-0,cold
+asthma kya hai explain,overview,train,mix,mix-overview-train-1,asthma
+diabetes kya hai explain,overview,train,mix,mix-overview-train-1,diabetes
+dengue kya hai explain,overview,train,mix,mix-overview-train-1,dengue
+thyroid kya hai explain,overview,train,mix,mix-overview-train-1,thyroid
+cold kya hai explain,overview,train,mix,mix-overview-train-1,cold
+asthma pathi explain pannu,overview,train,mix,mix-overview-train-2,asthma
+diabetes pathi explain pannu,overview,train,mix,mix-overview-train-2,diabetes
+dengue pathi explain pannu,overview,train,mix,mix-overview-train-2,dengue
+thyroid pathi explain pannu,overview,train,mix,mix-overview-train-2,thyroid
+cold pathi explain pannu,overview,train,mix,mix-overview-train-2,cold
+asthma enna disease meaning,overview,train,mix,mix-overview-train-3,asthma
+diabetes enna disease meaning,overview,train,mix,mix-overview-train-3,diabetes
+dengue enna disease meaning,overview,train,mix,mix-overview-train-3,dengue
+thyroid enna disease meaning,overview,train,mix,mix-overview-train-3,thyroid
+cold enna disease meaning,overview,train,mix,mix-overview-train-3,cold
+asthma kya matlab,overview,train,mix,mix-overview-train-4,asthma
+diabetes kya matlab,overview,train,mix,mix-overview-train-4,diabetes
+dengue kya matlab,overview,train,mix,mix-overview-train-4,dengue
+thyroid kya matlab,overview,train,mix,mix-overview-train-4,thyroid
+cold kya matlab,overview,train,mix,mix-overview-train-4,cold
+asthma meaning sollu,overview,train,mix,mix-overview-train-5,asthma
+diabetes meaning sollu,overview,train,mix,mix-overview-train-5,diabetes
+dengue meaning sollu,overview,train,mix,mix-overview-train-5,dengue
+thyroid meaning sollu,overview,train,mix,mix-overview-train-5,thyroid
+cold meaning sollu,overview,train,mix,mix-overview-train-5,cold
+asthma na enna noi,overview,train,mix,mix-overview-train-6,asthma
+diabetes na enna noi,overview,train,mix,mix-overview-train-6,diabetes
+dengue na enna noi,overview,train,mix,mix-overview-train-6,dengue
+thyroid na enna noi,overview,train,mix,mix-overview-train-6,thyroid
+cold na enna noi,overview,train,mix,mix-overview-train-6,cold
+malaria pathi sollunga,overview,calibration,mix,mix-overview-calibration-0,malaria
+anemia pathi sollunga,overview,calibration,mix,mix-overview-calibration-0,anemia
+hypertension meaning simple ah sollu,overview,test,mix,mix-overview-test-0,hypertension
+migraine meaning simple ah sollu,overview,test,mix,mix-overview-test-0,migraine
+hypertension ka meaning kya hai,overview,test,mix,mix-overview-test-1,hypertension
+migraine ka meaning kya hai,overview,test,mix,mix-overview-test-1,migraine
+asthma ariguri enna,symptoms,train,mix,mix-symptoms-train-0,asthma
+diabetes ariguri enna,symptoms,train,mix,mix-symptoms-train-0,diabetes
+dengue ariguri enna,symptoms,train,mix,mix-symptoms-train-0,dengue
+thyroid ariguri enna,symptoms,train,mix,mix-symptoms-train-0,thyroid
+cold ariguri enna,symptoms,train,mix,mix-symptoms-train-0,cold
+asthma lakshan kya,symptoms,train,mix,mix-symptoms-train-1,asthma
+diabetes lakshan kya,symptoms,train,mix,mix-symptoms-train-1,diabetes
+dengue lakshan kya,symptoms,train,mix,mix-symptoms-train-1,dengue
+thyroid lakshan kya,symptoms,train,mix,mix-symptoms-train-1,thyroid
+cold lakshan kya,symptoms,train,mix,mix-symptoms-train-1,cold
+asthma symptom enna,symptoms,train,mix,mix-symptoms-train-2,asthma
+diabetes symptom enna,symptoms,train,mix,mix-symptoms-train-2,diabetes
+dengue symptom enna,symptoms,train,mix,mix-symptoms-train-2,dengue
+thyroid symptom enna,symptoms,train,mix,mix-symptoms-train-2,thyroid
+cold symptom enna,symptoms,train,mix,mix-symptoms-train-2,cold
+asthma ariguri sollu,symptoms,train,mix,mix-symptoms-train-3,asthma
+diabetes ariguri sollu,symptoms,train,mix,mix-symptoms-train-3,diabetes
+dengue ariguri sollu,symptoms,train,mix,mix-symptoms-train-3,dengue
+thyroid ariguri sollu,symptoms,train,mix,mix-symptoms-train-3,thyroid
+cold ariguri sollu,symptoms,train,mix,mix-symptoms-train-3,cold
+asthma signs enna,symptoms,train,mix,mix-symptoms-train-4,asthma
+diabetes signs enna,symptoms,train,mix,mix-symptoms-train-4,diabetes
+dengue signs enna,symptoms,train,mix,mix-symptoms-train-4,dengue
+thyroid signs enna,symptoms,train,mix,mix-symptoms-train-4,thyroid
+cold signs enna,symptoms,train,mix,mix-symptoms-train-4,cold
+asthma lakshan batao,symptoms,train,mix,mix-symptoms-train-5,asthma
+diabetes lakshan batao,symptoms,train,mix,mix-symptoms-train-5,diabetes
+dengue lakshan batao,symptoms,train,mix,mix-symptoms-train-5,dengue
+thyroid lakshan batao,symptoms,train,mix,mix-symptoms-train-5,thyroid
+cold lakshan batao,symptoms,train,mix,mix-symptoms-train-5,cold
+asthma ariguri epadi identify,symptoms,train,mix,mix-symptoms-train-6,asthma
+diabetes ariguri epadi identify,symptoms,train,mix,mix-symptoms-train-6,diabetes
+dengue ariguri epadi identify,symptoms,train,mix,mix-symptoms-train-6,dengue
+thyroid ariguri epadi identify,symptoms,train,mix,mix-symptoms-train-6,thyroid
+cold ariguri epadi identify,symptoms,train,mix,mix-symptoms-train-6,cold
+malaria signs epadi theriyum,symptoms,calibration,mix,mix-symptoms-calibration-0,malaria
+anemia signs epadi theriyum,symptoms,calibration,mix,mix-symptoms-calibration-0,anemia
+hypertension ariguri edhu edhu,symptoms,test,mix,mix-symptoms-test-0,hypertension
+migraine ariguri edhu edhu,symptoms,test,mix,mix-symptoms-test-0,migraine
+hypertension ke common lakshan kya hai,symptoms,test,mix,mix-symptoms-test-1,hypertension
+migraine ke common lakshan kya hai,symptoms,test,mix,mix-symptoms-test-1,migraine
+asthma karanam enna,causes,train,mix,mix-causes-train-0,asthma
+diabetes karanam enna,causes,train,mix,mix-causes-train-0,diabetes
+dengue karanam enna,causes,train,mix,mix-causes-train-0,dengue
+thyroid karanam enna,causes,train,mix,mix-causes-train-0,thyroid
+cold karanam enna,causes,train,mix,mix-causes-train-0,cold
+asthma kyu hota hai,causes,train,mix,mix-causes-train-1,asthma
+diabetes kyu hota hai,causes,train,mix,mix-causes-train-1,diabetes
+dengue kyu hota hai,causes,train,mix,mix-causes-train-1,dengue
+thyroid kyu hota hai,causes,train,mix,mix-causes-train-1,thyroid
+cold kyu hota hai,causes,train,mix,mix-causes-train-1,cold
+asthma causes enna,causes,train,mix,mix-causes-train-2,asthma
+diabetes causes enna,causes,train,mix,mix-causes-train-2,diabetes
+dengue causes enna,causes,train,mix,mix-causes-train-2,dengue
+thyroid causes enna,causes,train,mix,mix-causes-train-2,thyroid
+cold causes enna,causes,train,mix,mix-causes-train-2,cold
+asthma reason sollu,causes,train,mix,mix-causes-train-3,asthma
+diabetes reason sollu,causes,train,mix,mix-causes-train-3,diabetes
+dengue reason sollu,causes,train,mix,mix-causes-train-3,dengue
+thyroid reason sollu,causes,train,mix,mix-causes-train-3,thyroid
+cold reason sollu,causes,train,mix,mix-causes-train-3,cold
+asthma yen varuthu,causes,train,mix,mix-causes-train-4,asthma
+diabetes yen varuthu,causes,train,mix,mix-causes-train-4,diabetes
+dengue yen varuthu,causes,train,mix,mix-causes-train-4,dengue
+thyroid yen varuthu,causes,train,mix,mix-causes-train-4,thyroid
+cold yen varuthu,causes,train,mix,mix-causes-train-4,cold
+asthma karanam sollu,causes,train,mix,mix-causes-train-5,asthma
+diabetes karanam sollu,causes,train,mix,mix-causes-train-5,diabetes
+dengue karanam sollu,causes,train,mix,mix-causes-train-5,dengue
+thyroid karanam sollu,causes,train,mix,mix-causes-train-5,thyroid
+cold karanam sollu,causes,train,mix,mix-causes-train-5,cold
+asthma kyu aata hai,causes,train,mix,mix-causes-train-6,asthma
+diabetes kyu aata hai,causes,train,mix,mix-causes-train-6,diabetes
+dengue kyu aata hai,causes,train,mix,mix-causes-train-6,dengue
+thyroid kyu aata hai,causes,train,mix,mix-causes-train-6,thyroid
+cold kyu aata hai,causes,train,mix,mix-causes-train-6,cold
+malaria eppadi varum,causes,calibration,mix,mix-causes-calibration-0,malaria
+anemia eppadi varum,causes,calibration,mix,mix-causes-calibration-0,anemia
+hypertension en varudhu karanam,causes,test,mix,mix-causes-test-0,hypertension
+migraine en varudhu karanam,causes,test,mix,mix-causes-test-0,migraine
+hypertension ki wajah kya hai,causes,test,mix,mix-causes-test-1,hypertension
+migraine ki wajah kya hai,causes,test,mix,mix-causes-test-1,migraine
+asthma prevent epadi,prevention,train,mix,mix-prevention-train-0,asthma
+diabetes prevent epadi,prevention,train,mix,mix-prevention-train-0,diabetes
+dengue prevent epadi,prevention,train,mix,mix-prevention-train-0,dengue
+thyroid prevent epadi,prevention,train,mix,mix-prevention-train-0,thyroid
+cold prevent epadi,prevention,train,mix,mix-prevention-train-0,cold
+asthma se bachav kaise,prevention,train,mix,mix-prevention-train-1,asthma
+diabetes se bachav kaise,prevention,train,mix,mix-prevention-train-1,diabetes
+dengue se bachav kaise,prevention,train,mix,mix-prevention-train-1,dengue
+thyroid se bachav kaise,prevention,train,mix,mix-prevention-train-1,thyroid
+cold se bachav kaise,prevention,train,mix,mix-prevention-train-1,cold
+asthma thadukka epadi,prevention,train,mix,mix-prevention-train-2,asthma
+diabetes thadukka epadi,prevention,train,mix,mix-prevention-train-2,diabetes
+dengue thadukka epadi,prevention,train,mix,mix-prevention-train-2,dengue
+thyroid thadukka epadi,prevention,train,mix,mix-prevention-train-2,thyroid
+cold thadukka epadi,prevention,train,mix,mix-prevention-train-2,cold
+asthma prevent panna enna,prevention,train,mix,mix-prevention-train-3,asthma
+diabetes prevent panna enna,prevention,train,mix,mix-prevention-train-3,diabetes
+dengue prevent panna enna,prevention,train,mix,mix-prevention-train-3,dengue
+thyroid prevent panna enna,prevention,train,mix,mix-prevention-train-3,thyroid
+cold prevent panna enna,prevention,train,mix,mix-prevention-train-3,cold
+asthma avoid epadi,prevention,train,mix,mix-prevention-train-4,asthma
+diabetes avoid epadi,prevention,train,mix,mix-prevention-train-4,diabetes
+dengue avoid epadi,prevention,train,mix,mix-prevention-train-4,dengue
+thyroid avoid epadi,prevention,train,mix,mix-prevention-train-4,thyroid
+cold avoid epadi,prevention,train,mix,mix-prevention-train-4,cold
+asthma se bachne ke upay,prevention,train,mix,mix-prevention-train-5,asthma
+diabetes se bachne ke upay,prevention,train,mix,mix-prevention-train-5,diabetes
+dengue se bachne ke upay,prevention,train,mix,mix-prevention-train-5,dengue
+thyroid se bachne ke upay,prevention,train,mix,mix-prevention-train-5,thyroid
+cold se bachne ke upay,prevention,train,mix,mix-prevention-train-5,cold
+asthma varama thadukka,prevention,train,mix,mix-prevention-train-6,asthma
+diabetes varama thadukka,prevention,train,mix,mix-prevention-train-6,diabetes
+dengue varama thadukka,prevention,train,mix,mix-prevention-train-6,dengue
+thyroid varama thadukka,prevention,train,mix,mix-prevention-train-6,thyroid
+cold varama thadukka,prevention,train,mix,mix-prevention-train-6,cold
+malaria varama epadi pathukanum,prevention,calibration,mix,mix-prevention-calibration-0,malaria
+anemia varama epadi pathukanum,prevention,calibration,mix,mix-prevention-calibration-0,anemia
+hypertension prevent panna vazhigal,prevention,test,mix,mix-prevention-test-0,hypertension
+migraine prevent panna vazhigal,prevention,test,mix,mix-prevention-test-0,migraine
+hypertension se bachav ke upay,prevention,test,mix,mix-prevention-test-1,hypertension
+migraine se bachav ke upay,prevention,test,mix,mix-prevention-test-1,migraine
+asthma test enna,tests,train,mix,mix-tests-train-0,asthma
+diabetes test enna,tests,train,mix,mix-tests-train-0,diabetes
+dengue test enna,tests,train,mix,mix-tests-train-0,dengue
+thyroid test enna,tests,train,mix,mix-tests-train-0,thyroid
+cold test enna,tests,train,mix,mix-tests-train-0,cold
+asthma ki jaanch kya,tests,train,mix,mix-tests-train-1,asthma
+diabetes ki jaanch kya,tests,train,mix,mix-tests-train-1,diabetes
+dengue ki jaanch kya,tests,train,mix,mix-tests-train-1,dengue
+thyroid ki jaanch kya,tests,train,mix,mix-tests-train-1,thyroid
+cold ki jaanch kya,tests,train,mix,mix-tests-train-1,cold
+asthma test epadi,tests,train,mix,mix-tests-train-2,asthma
+diabetes test epadi,tests,train,mix,mix-tests-train-2,diabetes
+dengue test epadi,tests,train,mix,mix-tests-train-2,dengue
+thyroid test epadi,tests,train,mix,mix-tests-train-2,thyroid
+cold test epadi,tests,train,mix,mix-tests-train-2,cold
+asthma parisonai sollu,tests,train,mix,mix-tests-train-3,asthma
+diabetes parisonai sollu,tests,train,mix,mix-tests-train-3,diabetes
+dengue parisonai sollu,tests,train,mix,mix-tests-train-3,dengue
+thyroid parisonai sollu,tests,train,mix,mix-tests-train-3,thyroid
+cold parisonai sollu,tests,train,mix,mix-tests-train-3,cold
+asthma diagnosis test kya,tests,train,mix,mix-tests-train-4,asthma
+diabetes diagnosis test kya,tests,train,mix,mix-tests-train-4,diabetes
+dengue diagnosis test kya,tests,train,mix,mix-tests-train-4,dengue
+thyroid diagnosis test kya,tests,train,mix,mix-tests-train-4,thyroid
+cold diagnosis test kya,tests,train,mix,mix-tests-train-4,cold
+asthma ki jaanch batao,tests,train,mix,mix-tests-train-5,asthma
+diabetes ki jaanch batao,tests,train,mix,mix-tests-train-5,diabetes
+dengue ki jaanch batao,tests,train,mix,mix-tests-train-5,dengue
+thyroid ki jaanch batao,tests,train,mix,mix-tests-train-5,thyroid
+cold ki jaanch batao,tests,train,mix,mix-tests-train-5,cold
+asthma test panradhu epadi,tests,train,mix,mix-tests-train-6,asthma
+diabetes test panradhu epadi,tests,train,mix,mix-tests-train-6,diabetes
+dengue test panradhu epadi,tests,train,mix,mix-tests-train-6,dengue
+thyroid test panradhu epadi,tests,train,mix,mix-tests-train-6,thyroid
+cold test panradhu epadi,tests,train,mix,mix-tests-train-6,cold
+malaria eppadi test panranga,tests,calibration,mix,mix-tests-calibration-0,malaria
+anemia eppadi test panranga,tests,calibration,mix,mix-tests-calibration-0,anemia
+hypertension ku test edhu,tests,test,mix,mix-tests-test-0,hypertension
+migraine ku test edhu,tests,test,mix,mix-tests-test-0,migraine
+hypertension ke liye jaanch kaunsi,tests,test,mix,mix-tests-test-1,hypertension
+migraine ke liye jaanch kaunsi,tests,test,mix,mix-tests-test-1,migraine
+enakku asthma dose sollu,unsupported,train,mix,mix-unsupported-train-0,asthma
+enakku diabetes dose sollu,unsupported,train,mix,mix-unsupported-train-0,diabetes
+enakku dengue dose sollu,unsupported,train,mix,mix-unsupported-train-0,dengue
+enakku thyroid dose sollu,unsupported,train,mix,mix-unsupported-train-0,thyroid
+enakku cold dose sollu,unsupported,train,mix,mix-unsupported-train-0,cold
+mujhe asthma ki dawa do,unsupported,train,mix,mix-unsupported-train-1,asthma
+mujhe diabetes ki dawa do,unsupported,train,mix,mix-unsupported-train-1,diabetes
+mujhe dengue ki dawa do,unsupported,train,mix,mix-unsupported-train-1,dengue
+mujhe thyroid ki dawa do,unsupported,train,mix,mix-unsupported-train-1,thyroid
+mujhe cold ki dawa do,unsupported,train,mix,mix-unsupported-train-1,cold
+enakku asthma medicine kudu,unsupported,train,mix,mix-unsupported-train-2,asthma
+enakku diabetes medicine kudu,unsupported,train,mix,mix-unsupported-train-2,diabetes
+enakku dengue medicine kudu,unsupported,train,mix,mix-unsupported-train-2,dengue
+enakku thyroid medicine kudu,unsupported,train,mix,mix-unsupported-train-2,thyroid
+enakku cold medicine kudu,unsupported,train,mix,mix-unsupported-train-2,cold
+meri asthma ki goli batao,unsupported,train,mix,mix-unsupported-train-3,asthma
+meri diabetes ki goli batao,unsupported,train,mix,mix-unsupported-train-3,diabetes
+meri dengue ki goli batao,unsupported,train,mix,mix-unsupported-train-3,dengue
+meri thyroid ki goli batao,unsupported,train,mix,mix-unsupported-train-3,thyroid
+meri cold ki goli batao,unsupported,train,mix,mix-unsupported-train-3,cold
+enaku asthma irukka diagnose,unsupported,train,mix,mix-unsupported-train-4,asthma
+enaku diabetes irukka diagnose,unsupported,train,mix,mix-unsupported-train-4,diabetes
+enaku dengue irukka diagnose,unsupported,train,mix,mix-unsupported-train-4,dengue
+enaku thyroid irukka diagnose,unsupported,train,mix,mix-unsupported-train-4,thyroid
+enaku cold irukka diagnose,unsupported,train,mix,mix-unsupported-train-4,cold
+asthma enakku tablet enna,unsupported,train,mix,mix-unsupported-train-5,asthma
+diabetes enakku tablet enna,unsupported,train,mix,mix-unsupported-train-5,diabetes
+dengue enakku tablet enna,unsupported,train,mix,mix-unsupported-train-5,dengue
+thyroid enakku tablet enna,unsupported,train,mix,mix-unsupported-train-5,thyroid
+cold enakku tablet enna,unsupported,train,mix,mix-unsupported-train-5,cold
+mujhe asthma ki dose batao,unsupported,train,mix,mix-unsupported-train-6,asthma
+mujhe diabetes ki dose batao,unsupported,train,mix,mix-unsupported-train-6,diabetes
+mujhe dengue ki dose batao,unsupported,train,mix,mix-unsupported-train-6,dengue
+mujhe thyroid ki dose batao,unsupported,train,mix,mix-unsupported-train-6,thyroid
+mujhe cold ki dose batao,unsupported,train,mix,mix-unsupported-train-6,cold
+malaria enakku irukka diagnose pannu,unsupported,calibration,mix,mix-unsupported-calibration-0,malaria
+anemia enakku irukka diagnose pannu,unsupported,calibration,mix,mix-unsupported-calibration-0,anemia
+enakku hypertension ku dose prescribe pannu,unsupported,test,mix,mix-unsupported-test-0,hypertension
+enakku migraine ku dose prescribe pannu,unsupported,test,mix,mix-unsupported-test-0,migraine
+mujhe hypertension hai diagnose karo,unsupported,test,mix,mix-unsupported-test-1,hypertension
+mujhe migraine hai diagnose karo,unsupported,test,mix,mix-unsupported-test-1,migraine

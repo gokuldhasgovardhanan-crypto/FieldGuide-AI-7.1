@@ -65,7 +65,19 @@ try{
  const data=JSON.stringify({salt:[...salt],iv:[...iv],data:[...new Uint8Array(encrypted)]})
  await deny('sync',asha,{data:fixture,previous:null})
  await ok('sync',asha,{data,previous:null})
+ // Replay exact committed ciphertext after hypothetical lost response.
+ await ok('sync',asha,{data,previous:null})
+ await deny('sync',null,{data,previous:null})
+ const iv2=randomBytes(12)
+ const encrypted2=await subtle.encrypt({name:'AES-GCM',iv:iv2},key,Buffer.from(fixture))
+ const next=JSON.stringify({salt:[...salt],iv:[...iv2],data:[...new Uint8Array(encrypted2)]})
+ // Different ciphertext cannot overwrite the newer state with a stale predecessor.
+ await deny('sync',asha,{data:next,previous:null})
+ await ok('sync',asha,{data:next,previous:data})
+ await ok('sync',asha,{data:next,previous:data})
  await deny('sync',asha,{data,previous:null})
+ await deny('sync',asha,{data:next,previous:'invalid predecessor'})
+ assert.equal((await login('asha')).payload,next)
  assert.equal((await login('nurse')).payload,null)
  await ok('toggle',a,{name:'asha'})
  await deny('ping',asha)
@@ -83,5 +95,5 @@ try{
  assert.equal((await ok('check')).setup,false)
  const recovered=JSON.parse((await login('asha')).payload)
  assert.equal(Buffer.from(await subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(recovered.iv)},key,new Uint8Array(recovered.data))).toString(),fixture)
- console.log('PASS encrypted save and reload after restart, stale save rejection, logout, account disable and expiry')
+ console.log('PASS encrypted save and reload after restart, duplicate ciphertext acknowledgement, superseded replay and stale save rejection, unauthorized replay denial, account isolation, logout, account disable and expiry')
 }finally{if(server?.listening)await stop();rmSync(dir,{recursive:true,force:true})}

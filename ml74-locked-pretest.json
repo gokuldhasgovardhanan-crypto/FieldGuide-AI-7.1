@@ -1,0 +1,82 @@
+{
+  "train": 2206,
+  "temperature_fit": 84,
+  "threshold_validation": 84,
+  "locked_model_sha256": "26e1f7c01162f612f55737cf14710828ea69d8055dcf14b11797dac7fb9d297a",
+  "model_bytes": 271397,
+  "temperature": 0.7000000000000001,
+  "threshold": 0.85,
+  "margin": 0.65,
+  "gate": {
+    "precision": 0.98,
+    "eligible_coverage": 0.25,
+    "min_accepted": 24,
+    "max_tests_false_accepts": 0,
+    "max_unsupported_false_accepts": 0
+  },
+  "validation_gate": true,
+  "validation": {
+    "n": 84,
+    "raw_accuracy": 0.9761904761904762,
+    "macro_f1": 0.979933110367893,
+    "accepted": 46,
+    "correct_accepted": 46,
+    "coverage": 0.5476190476190477,
+    "eligible_coverage": 0.9583333333333334,
+    "accepted_precision": 1.0,
+    "unsupported_false_accepts": 0,
+    "tests_false_accepts": 0,
+    "confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        22
+      ]
+    ],
+    "nll": 0.11833845834420667,
+    "explicit_agreement_count": 46
+  }
+}

@@ -1,7 +1,7 @@
 function nearby66(host,district='',region=''){
  host.innerHTML=`<div class="switch71"><button type="button" data-by-point aria-pressed="true">Nearby</button><button type="button" data-by-place aria-pressed="false">By district</button></div>
  <section data-point>
- <h3>Nearby healthcare</h3><p>Choose a point in India. Distances start here, even if you selected a different village.</p>
+ <h3>Nearby healthcare</h3><p class="notice71"><b>Emergency?</b> Call <a href="tel:112">112</a> in India. Do not delay emergency care for this directory. Listings are not verified for referral availability.</p><p>Choose a point in India. Distances start here, even if you selected a different village.</p>
  <div class="grid65"><label>Latitude<input type="number" step="any" min="6" max="38" placeholder="e.g. 11.017" autocomplete="off"></label><label>Longitude<input type="number" step="any" min="68" max="98" placeholder="e.g. 76.956" autocomplete="off"></label></div>
  <div class="controls71"><button type="button" data-gps>Preview GPS location</button><button type="button" data-reset>Clear point</button></div>
  <div class="controls71"><label><span>Radius</span><select aria-label="Search radius" data-radius><option value="5">5 km</option><option value="10">10 km</option><option value="25">25 km</option></select></label><button type="button" data-search class="primary">Search nearby</button></div>
@@ -11,7 +11,7 @@ function nearby66(host,district='',region=''){
  <div class="set71"><h4>Hospitals &amp; clinics</h4><small>Mapped sites · 27 Nov 2026 · ${credit71}</small><p data-mapcount></p><div data-local></div></div>
  <div class="set71"><h4>Public health facilities</h4><small>NIC HealthGIS · Date unknown · Government Open Data License – India</small><p data-niccount></p><div data-public></div></div>
  </section>
- <div class="online71"><h4>Check online · 5 km</h4><p>Sends the area to overpass-api.de, rounded to two decimals. Includes mapped pharmacies and doctors. Hours and availability are unknown.</p>
+ <div class="online71"><h4>Check online · 5 km</h4><p>Only use a public test point. On click, sends the approximate area to overpass-api.de (two decimals); the service may log its request and IP address. Map freshness is not facility availability.</p>
  <button type="button" data-live>Check live map</button><p role="status" data-online></p><div data-list></div><small>${credit71}</small><div class="maps67"></div></div>
  </section>
  <section data-place hidden>
@@ -121,7 +121,7 @@ function nearby66(host,district='',region=''){
    }
    if(data.elements.length&&!hits.length)throw Error()
    const rows=rank71(hits,5)
-   online.textContent=(rows.length?'Showing '+Math.min(12,rows.length)+' of '+rows.length+' mapped matches':'No matches returned within 5 km')+' · up to 150 candidates · '+new Date().toLocaleTimeString()
+   online.textContent=(rows.length?'Showing '+Math.min(12,rows.length)+' of '+rows.length+' mapped matches':'No matches returned within 5 km')+' · map queried '+new Date().toLocaleTimeString()+' · up to 150 candidates · operational availability not verified'
    if(rows.length)cards71(list,rows.slice(0,12),12)
   }catch{
    if(active())online.textContent='Live lookup unavailable. '+(c.signal.aborted?'Request timed out. ':'')+'Use the saved directory or map links.'

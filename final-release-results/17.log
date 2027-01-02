@@ -1,0 +1,2 @@
+PASS first-install network failure visible, explicit retry, six integrity-pinned assets installed
+PASS integrity mismatch rejected, active-cache eviction detected/repaired, four online/offline flaps preserve local response

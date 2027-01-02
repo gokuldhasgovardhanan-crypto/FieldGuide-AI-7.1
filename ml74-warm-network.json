@@ -1,0 +1,47 @@
+{
+  "strong": {
+    "median_ms": 64.2,
+    "max_ms": 73.6,
+    "samples_ms": [
+      71.3,
+      73.6,
+      64.2,
+      61.1,
+      62.8
+    ],
+    "latency_ms": 20,
+    "download_bytes_sec": 2500000,
+    "upload_bytes_sec": 1000000,
+    "cached_local_directory_search_ms": 257.7
+  },
+  "simulated_2g": {
+    "median_ms": 80.8,
+    "max_ms": 84.7,
+    "samples_ms": [
+      82.3,
+      73.0,
+      75.6,
+      84.7,
+      80.8
+    ],
+    "latency_ms": 1200,
+    "download_bytes_sec": 20000,
+    "upload_bytes_sec": 5000,
+    "cached_local_directory_search_ms": 479.0
+  },
+  "offline": {
+    "median_ms": 83.7,
+    "max_ms": 216.7,
+    "samples_ms": [
+      77.1,
+      66.0,
+      83.7,
+      84.3,
+      216.7
+    ],
+    "latency_ms": 0,
+    "download_bytes_sec": 0,
+    "upload_bytes_sec": 0,
+    "cached_local_directory_search_ms": 310.5
+  }
+}

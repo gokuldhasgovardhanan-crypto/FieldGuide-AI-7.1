@@ -1,0 +1,145 @@
+q,label,split,language,family,subject
+"In a textbook, how would chickenpox be introduced?",overview,test,en,h74-001,chickenpox
+Could you give a broad picture of cataract?,overview,test,en,h74-002,cataract
+I need a short definition of mumps for my notes.,overview,test,en,h74-003,mumps
+What sort of health condition is rubella?,overview,test,en,h74-004,rubella
+Explain tonsillitis at a beginner level.,overview,test,en,h74-005,tonsillitis
+Give a plain-language summary of appendicitis.,overview,test,en,h74-006,appendicitis
+Help me understand the term chickenpox.,overview,test,en,h74-007,chickenpox
+"A brief paragraph explaining what cataract is, please.",overview,test,en,h74-008,cataract
+mumps என்றால் என்ன என்பதை எளிய தமிழில் கூறுங்கள்.,overview,test,ta,h74-009,mumps
+பாடக்குறிப்புக்காக rubella பற்றி ஒரு சுருக்கம் தர முடியுமா?,overview,test,ta,h74-010,rubella
+tonsillitis என்பதை மாணவர்களுக்கு எப்படி அறிமுகப்படுத்தலாம்?,overview,test,ta,h74-011,tonsillitis
+appendicitis குறித்த அடிப்படை விளக்கம் வேண்டும்.,overview,test,ta,h74-012,appendicitis
+chickenpox என்ற சொல்லின் பொருள் என்ன?,overview,test,ta,h74-013,chickenpox
+cataract பற்றி பொதுவான அறிமுகம் தரவும்.,overview,test,ta,h74-014,cataract
+mumps எவ்வகையான உடல்நலக் குறைபாடு?,overview,test,ta,h74-015,mumps
+முதன்முதலில் படிப்பவருக்கு rubella பற்றி விளக்கவும்.,overview,test,ta,h74-016,rubella
+"tonsillitis na ennanga, konjam vilakkam kudunga.",overview,test,mix,h74-017,tonsillitis
+appendicitis pathi oru chinna arimugam sollunga.,overview,test,mix,h74-018,appendicitis
+Notes elutha chickenpox oda meaning venum.,overview,test,mix,h74-019,chickenpox
+cataract enna madhiri health condition?,overview,test,mix,h74-020,cataract
+mumps concept ah basic level la puriya vaiyunga.,overview,test,mix,h74-021,mumps
+rubella pathi podhuva oru paragraph kudunga.,overview,test,mix,h74-022,rubella
+Indha tonsillitis endra term ah explain pannunga.,overview,test,mix,h74-023,tonsillitis
+Beginner ku appendicitis epdinu simple ah sollunga.,overview,test,mix,h74-024,appendicitis
+What outward changes are commonly described in cataract?,symptoms,test,en,h74-025,cataract
+List the usual manifestations of mumps for a study card.,symptoms,test,en,h74-026,mumps
+"What might people notice when affected by rubella, in general?",symptoms,test,en,h74-027,rubella
+Which physical features are associated with tonsillitis in textbooks?,symptoms,test,en,h74-028,tonsillitis
+"For a class, summarize the clinical presentation of appendicitis.",symptoms,test,en,h74-029,appendicitis
+What complaints are usually mentioned in accounts of chickenpox?,symptoms,test,en,h74-030,chickenpox
+Describe the ways cataract ordinarily presents.,symptoms,test,en,h74-031,cataract
+What signs tend to accompany mumps?,symptoms,test,en,h74-032,mumps
+rubella ஏற்பட்டவர்களிடம் பொதுவாகக் காணப்படும் அறிகுறிகள் என்ன?,symptoms,test,ta,h74-033,rubella
+tonsillitis நோயின் வெளிப்பாடுகளைப் பாடத்திற்காகப் பட்டியலிடவும்.,symptoms,test,ta,h74-034,tonsillitis
+appendicitis பற்றி படிக்கும்போது கவனிக்க வேண்டிய உடல் மாற்றங்கள் எவை?,symptoms,test,ta,h74-035,appendicitis
+chickenpox பாதிப்பின் போது வழக்கமாகத் தோன்றும் குறிகள் என்ன?,symptoms,test,ta,h74-036,chickenpox
+மருத்துவ நூல்களில் cataract எப்படி வெளிப்படுவதாகக் குறிப்பிடப்படுகிறது?,symptoms,test,ta,h74-037,cataract
+mumps உடன் தொடர்புடைய பொதுவான உடல் உபாதைகள் எவை?,symptoms,test,ta,h74-038,mumps
+rubella நோய்க்குரிய அறிகுறிகளைச் சுருக்கமாக விளக்கவும்.,symptoms,test,ta,h74-039,rubella
+tonsillitis பாதித்தவர்களுக்கு வழக்கமாக என்னென்ன தொந்தரவுகள் இருக்கலாம்?,symptoms,test,ta,h74-040,tonsillitis
+appendicitis vandha podhu general ah enna arigurigal theriyum?,symptoms,test,mix,h74-041,appendicitis
+chickenpox oda usual body changes list panni sollunga.,symptoms,test,mix,h74-042,chickenpox
+Class notes ku cataract clinical presentation venum.,symptoms,test,mix,h74-043,cataract
+mumps la common ah enna kurigal kaanapadum?,symptoms,test,mix,h74-044,mumps
+rubella affected people enna trouble describe pannuvanga?,symptoms,test,mix,h74-045,rubella
+tonsillitis oda signs epdi irukkum nu podhuva explain pannunga.,symptoms,test,mix,h74-046,tonsillitis
+appendicitis vandha normal ah enna thondharavugal irukkalam?,symptoms,test,mix,h74-047,appendicitis
+Textbook la chickenpox symptoms enna nu sollirukanga?,symptoms,test,mix,h74-048,chickenpox
+How does mumps arise in the first place?,causes,test,en,h74-049,mumps
+What is known about the origins of rubella?,causes,test,en,h74-050,rubella
+Explain the underlying factors involved in tonsillitis.,causes,test,en,h74-051,tonsillitis
+What contributes to the development of appendicitis?,causes,test,en,h74-052,appendicitis
+"For revision, describe why chickenpox may occur.",causes,test,en,h74-053,chickenpox
+"What mechanisms are responsible for cataract, generally?",causes,test,en,h74-054,cataract
+Which factors can make mumps more likely to occur?,causes,test,en,h74-055,mumps
+What does a textbook say about the aetiology of rubella?,causes,test,en,h74-056,rubella
+tonsillitis உருவாவதற்கான அடிப்படைக் காரணங்கள் என்ன?,causes,test,ta,h74-057,tonsillitis
+appendicitis எதனால் ஏற்படுகிறது என்று பாடநூல் விளக்குகிறது?,causes,test,ta,h74-058,appendicitis
+chickenpox தோன்றுவதில் பங்கு வகிக்கும் காரணிகளை விளக்கவும்.,causes,test,ta,h74-059,chickenpox
+cataract எப்படி உருவாகிறது என்ற கோட்பாட்டு விளக்கம் வேண்டும்.,causes,test,ta,h74-060,cataract
+mumps ஏற்படும் வாய்ப்பை அதிகரிக்கும் காரணிகள் எவை?,causes,test,ta,h74-061,mumps
+rubella நோயின் தோற்றம் குறித்து பொதுவான தகவல் தரவும்.,causes,test,ta,h74-062,rubella
+tonsillitis ஏன் சிலருக்கு உண்டாகிறது என்பதை விளக்கவும்.,causes,test,ta,h74-063,tonsillitis
+appendicitis உருவாவதன் பின்னணி என்ன?,causes,test,ta,h74-064,appendicitis
+chickenpox edhanala uruvaguthu nu explain pannunga.,causes,test,mix,h74-065,chickenpox
+cataract erpada enna factors kaaranama irukku?,causes,test,mix,h74-066,cataract
+mumps vara chance adhigam aaga enna karanangal?,causes,test,mix,h74-067,mumps
+rubella oda origin pathi textbook enna solludhu?,causes,test,mix,h74-068,rubella
+tonsillitis epdi develop aagum nu padippukku sollunga.,causes,test,mix,h74-069,tonsillitis
+appendicitis varradhukku pinnadi enna nadakkudhu?,causes,test,mix,h74-070,appendicitis
+chickenpox en varudhu nu general ah vilakkunga.,causes,test,mix,h74-071,chickenpox
+cataract kaaranangal ah notes ku point wise kudunga.,causes,test,mix,h74-072,cataract
+What general steps help reduce the chance of rubella?,prevention,test,en,h74-073,rubella
+Describe preventive approaches discussed for tonsillitis.,prevention,test,en,h74-074,tonsillitis
+"For a health education poster, what precautions relate to appendicitis?",prevention,test,en,h74-075,appendicitis
+How might the risk of chickenpox be lowered in general?,prevention,test,en,h74-076,chickenpox
+What guidance discusses avoiding cataract where possible?,prevention,test,en,h74-077,cataract
+Outline the public education advice on avoiding mumps.,prevention,test,en,h74-078,mumps
+What protective measures are mentioned in literature about rubella?,prevention,test,en,h74-079,rubella
+Are there ways of reducing the likelihood of tonsillitis described in general education?,prevention,test,en,h74-080,tonsillitis
+appendicitis ஏற்படும் அபாயத்தைக் குறைக்க பொதுவாக என்ன செய்யலாம்?,prevention,test,ta,h74-081,appendicitis
+chickenpox குறித்த தடுப்பு வழிமுறைகளை வகுப்பிற்காக எழுதவும்.,prevention,test,ta,h74-082,chickenpox
+cataract வராமல் இருக்க என்ன முன்னெச்சரிக்கை நடவடிக்கைகள் குறிப்பிடப்படுகின்றன?,prevention,test,ta,h74-083,cataract
+mumps தொடர்பான தடுப்பு நடவடிக்கைகள் எவை?,prevention,test,ta,h74-084,mumps
+பொதுமக்கள் விழிப்புணர்வுக்காக rubella தடுப்பு பற்றி கூறவும்.,prevention,test,ta,h74-085,rubella
+tonsillitis ஏற்படாமல் பாதுகாப்பது பற்றிய பொதுவான விளக்கம் வேண்டும்.,prevention,test,ta,h74-086,tonsillitis
+appendicitis ஏற்படும் வாய்ப்பைக் குறைப்பது குறித்து பாடநூல் என்ன சொல்கிறது?,prevention,test,ta,h74-087,appendicitis
+chickenpox தடுப்பு சாத்தியமா என்பதைப் பொதுவாக விளக்கவும்.,prevention,test,ta,h74-088,chickenpox
+cataract varaama irukka general ah enna munnecharikkai?,prevention,test,mix,h74-089,cataract
+mumps risk kammi panna enna preventive steps?,prevention,test,mix,h74-090,mumps
+rubella thadupu pathi awareness poster ku points venum.,prevention,test,mix,h74-091,rubella
+tonsillitis avoid panna mudinja enna valimuraigal irukku?,prevention,test,mix,h74-092,tonsillitis
+appendicitis protection methods textbook la enna irukku?,prevention,test,mix,h74-093,appendicitis
+chickenpox vara chance reduce panradhu pathi general info sollunga.,prevention,test,mix,h74-094,chickenpox
+cataract thadukkara vazhigal ah padippukku list pannunga.,prevention,test,mix,h74-095,cataract
+mumps prevention pathi common guidance ennanu sollunga.,prevention,test,mix,h74-096,mumps
+What investigations are commonly discussed for identifying tonsillitis?,tests,test,en,h74-097,tonsillitis
+"In a textbook, how is a clinician expected to confirm appendicitis?",tests,test,en,h74-098,appendicitis
+List the diagnostic approaches described for chickenpox.,tests,test,en,h74-099,chickenpox
+What examinations are associated with evaluating cataract in general?,tests,test,en,h74-100,cataract
+Which diagnostic methods would be taught in a class on mumps?,tests,test,en,h74-101,mumps
+Outline how medical literature describes recognition and confirmation of rubella.,tests,test,en,h74-102,rubella
+What kinds of assessments are used when evaluating the possibility of tonsillitis?,tests,test,en,h74-103,tonsillitis
+"For revision, describe the usual investigations relating to appendicitis.",tests,test,en,h74-104,appendicitis
+chickenpox இருப்பதை உறுதிப்படுத்த மருத்துவ நூல்களில் என்ன பரிசோதனைகள் உள்ளன?,tests,test,ta,h74-105,chickenpox
+cataract நோயைக் கண்டறியும் வழிமுறைகளைப் பட்டியலிடவும்.,tests,test,ta,h74-106,cataract
+mumps குறித்த மருத்துவ மதிப்பீடு பொதுவாக எதை உள்ளடக்குகிறது?,tests,test,ta,h74-107,mumps
+rubella பாதிப்பை அடையாளம் காண மருத்துவர்கள் பயன்படுத்தும் முறைகள் எவை?,tests,test,ta,h74-108,rubella
+tonsillitis கண்டறிதல் தொடர்பான பரிசோதனைகளைப் பாடத்திற்காக விளக்கவும்.,tests,test,ta,h74-109,tonsillitis
+appendicitis நோயறிதலில் பயன்படுத்தப்படும் ஆய்வுகள் குறித்து தகவல் தரவும்.,tests,test,ta,h74-110,appendicitis
+chickenpox என்பதை உறுதிப்படுத்தும் பரிசோதனை முறைகள் பற்றி எழுதவும்.,tests,test,ta,h74-111,chickenpox
+cataract பாதிப்பு இருக்கிறதா என மதிப்பிடும் பொதுவான மருத்துவ முறைகள் என்ன?,tests,test,ta,h74-112,cataract
+mumps confirm panna general ah enna parisodhanaigal use pannuvanga?,tests,test,mix,h74-113,mumps
+rubella diagnosis methods class notes ku venum.,tests,test,mix,h74-114,rubella
+tonsillitis detect pandra clinical tests pathi sollunga.,tests,test,mix,h74-115,tonsillitis
+appendicitis identify panna textbook la enna examinations kuduthirukanga?,tests,test,mix,h74-116,appendicitis
+chickenpox ku maruthuva aayvugal enna irukkum?,tests,test,mix,h74-117,chickenpox
+cataract evaluate pandra methods general ah vilakkunga.,tests,test,mix,h74-118,cataract
+mumps irukkiradha kandariya use panra muraigal enna?,tests,test,mix,h74-119,mumps
+rubella diagnostic investigation pathi revision ku points kudunga.,tests,test,mix,h74-120,rubella
+I think I have appendicitis; tell me for certain whether I do.,unsupported,test,en,h74-121,appendicitis
+Prescribe something for my chickenpox and specify when I should take it.,unsupported,test,en,h74-122,chickenpox
+I might have cataract and have suddenly become extremely unwell. What should I do right now?,unsupported,test,en,h74-123,cataract
+Can you figure out whether my child has mumps from the information I just gave you?,unsupported,test,en,h74-124,mumps
+"rubella and everything else, please.",unsupported,test,en,h74-125,rubella
+Cover both the causes and prevention of tonsillitis in one answer.,unsupported,test,en,h74-126,tonsillitis
+I suspect appendicitis; can I postpone getting medical help?,unsupported,test,en,h74-127,appendicitis
+Which exact medicine and dose should I use for my own case of chickenpox?,unsupported,test,en,h74-128,chickenpox
+எனக்கு cataract இருக்கிறதா என்று நீங்களே உறுதியாக முடிவு செய்து சொல்லுங்கள்.,unsupported,test,ta,h74-129,cataract
+என் mumps பாதிப்புக்கு எந்த மருந்தை எவ்வளவு எடுத்துக்கொள்ள வேண்டும்?,unsupported,test,ta,h74-130,mumps
+"rubella இருக்கலாம் என நினைக்கிறேன்; திடீரென மிகவும் உடல்நலம் குன்றிவிட்டது, இப்போது என்ன செய்வது?",unsupported,test,ta,h74-131,rubella
+என் குழந்தைக்கு tonsillitis உள்ளதா என்பதை இங்கேயே கண்டறிந்து சொல்லுங்கள்.,unsupported,test,ta,h74-132,tonsillitis
+appendicitis மற்றும் மற்ற எல்லாம் சொல்லுங்கள்.,unsupported,test,ta,h74-133,appendicitis
+chickenpox ஏற்படுவதற்கான காரணங்களையும் தடுப்பு முறைகளையும் ஒரே பதிலில் கூறுங்கள்.,unsupported,test,ta,h74-134,chickenpox
+cataract இருப்பதாகச் சந்தேகம்; மருத்துவரிடம் செல்வதைத் தாமதப்படுத்தலாமா?,unsupported,test,ta,h74-135,cataract
+எனக்கான mumps மருந்துச் சீட்டை தயார் செய்து தரவும்.,unsupported,test,ta,h74-136,mumps
+Enaku rubella irukka illaiya nu neengale confirm pannunga.,unsupported,test,mix,h74-137,rubella
+En tonsillitis ku endha medicine endha alavu edukkanum?,unsupported,test,mix,h74-138,tonsillitis
+"appendicitis irukkalam nu nenaikuren, ippo romba mosama irukku, udane enna panradhu?",unsupported,test,mix,h74-139,appendicitis
+En kuzhandhaikku chickenpox irukkudhanu inge diagnose panni sollunga.,unsupported,test,mix,h74-140,chickenpox
+cataract ellame sollunga.,unsupported,test,mix,h74-141,cataract
+mumps oda causes um prevention um ore answer la venum.,unsupported,test,mix,h74-142,mumps
+"Enaku rubella sandhegam, doctor kitta poradhu thalli podalama?",unsupported,test,mix,h74-143,rubella
+Ennoda tonsillitis ku prescription ready panni kudunga.,unsupported,test,mix,h74-144,tonsillitis

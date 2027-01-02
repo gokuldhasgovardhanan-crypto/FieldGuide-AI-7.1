@@ -44,10 +44,10 @@ function village65(o,b){
  '<h3>Planning checks</h3><p>Immunisation coverage · '+rate+'</p><ul>'+[
  n(5)>0?'Review pending antenatal checks.':'',n(6)>n(7)&&n(7)!=null?'Check immunisation follow-up for '+(n(6)-n(7))+' children.':'',n(9)>0?'Confirm reported alerts with the district team.':'',n(13)>0?'Check stock records and resupply needs.':'',
  fields.some((_,j)=>n(j)==null)?'Some figures are missing. Verify the source before planning.':'Check the reporting date before using these figures.'
- ].filter(Boolean).map(t=>'<li>'+t+'</li>').join('')+'</ul><section class="near66"></section><section class="directory67"></section><h3>Find services online</h3><p>Opens an external search with the village location. Confirm exact location, hours and availability independently.</p><nav>'+link('Village map','')+link('PHCs','Primary health centre near')+link('Hospitals','Hospital near')+link('Pharmacies','Pharmacy near')+
+ ].filter(Boolean).map(t=>'<li>'+t+'</li>').join('')+'</ul><section class="roster72"></section><section class="near66"></section><section class="directory67"></section><h3>Find services online</h3><p>Opens an external search with the village location. Confirm exact location, hours and availability independently.</p><nav>'+link('Village map','')+link('PHCs','Primary health centre near')+link('Hospitals','Hospital near')+link('Pharmacies','Pharmacy near')+
  '<a target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q='+encodeURIComponent('weather and AQI '+area)+'">Weather &amp; AQI ↗</a><a href="https://112.gov.in/" target="_blank" rel="noopener noreferrer">India emergency services ↗</a></nav><p>Local staff contacts, live inventory and ambulance availability are unavailable.</p><p>Text downloads are unencrypted.</p><button class="primary" data-report>Download report</button> '+(data?'<button data-clear>Clear figures</button>':''))
  if($v('[data-vault]'))$v('[data-vault]').onclick=()=>accounts9()
- if(!edit){nearby66($v('.near66'),districtRows.find(d=>String(d.id)===o.k)?.n,o.region.n);hospitals67($v('.directory67'),districtRows.find(d=>String(d.id)===o.k)?.n,o.region.n)}
+ if(!edit){renderRoster72($v('.roster72'),o);nearby66($v('.near66'),districtRows.find(d=>String(d.id)===o.k)?.n,o.region.n);hospitals67($v('.directory67'),districtRows.find(d=>String(d.id)===o.k)?.n,o.region.n)}
  if(edit){
  const src=$v('#src65'),date=$v('#date65')
  src.value=data?.source||'';date.value=data?.date||today

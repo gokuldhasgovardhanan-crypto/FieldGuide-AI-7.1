@@ -1,0 +1,11 @@
+{
+  "cache": "fg5-health-f461fd15e5b36801",
+  "pins": {
+    "./index.html": "sha256-mKJ4gPK1jPMuwpOT+uUbgymhK0Ahslgp0J8OTrkR5dA=",
+    "./locations.bin": "sha256-1/uxOWFzhwMO3Qbewnk7BZpXyS8+xWGTOfeUhW1WWq4=",
+    "./manifest.webmanifest": "sha256-+fYaPB4cSxL0pVpjMFSH6YH0CnM4R2j2B5UOuijxTlU=",
+    "./mark.svg": "sha256-K3veGHAo4SK6bBjSsgrL03ddFn+OTAdMsnOBSDNidOY=",
+    "./centres71.json": "sha256-wWYrCVMSDtNOUL8uwXVqM6VSzBvR6E97EF2Xj1BGFFw=",
+    "./mapped71.json": "sha256-2CmLGm071Q88FaHntSKBp0sFrYf4WKrHLCHONiBMfkU="
+  }
+}

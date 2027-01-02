@@ -79,6 +79,7 @@ function cards71(box,hits,max=6){
    if(row.km!=null)add71(item,'span',row.km<0.1?'< 0.1 km':row.km.toFixed(1)+' km','dist71')
    add71(item,'strong',row.name)
    add71(item,'div',[row.kind,row.place].filter(Boolean).join(' · '))
+   add71(item,'small','Operational status unverified · confirm directly before travel')
    if(row.x)link71(item,'View map ↗','https://www.openstreetmap.org/?mlat='+row.x+'&mlon='+row.y+'#map=16/'+row.x+'/'+row.y)
    else add71(item,'small','No distinct map point')
   }

@@ -92,9 +92,14 @@ export function staffService({env={},send=fetch,dir=join(homedir(),'.fieldguide6
  return result
  }
  if(op==='sync'){
- if(!validBox(body.data)||!(body.previous===null||typeof body.previous==='string'))return denied
+ if(!validBox(body.data)||!(body.previous===null||validBox(body.previous)))return denied
+ // A lost response can leave this exact ciphertext already committed. A duplicate
+ // may acknowledge only the authenticated account's CURRENT ciphertext; a
+ // different or superseded payload still requires compare-and-swap.
  const r=run('UPDATE accounts SET payload=? WHERE name=? AND payload IS ?',body.data,who,body.previous)
- return r.changes?{}:{error:'Another session has changed this workspace. Export a backup before reopening.'}
+ if(r.changes)return {}
+ if(get('SELECT payload FROM accounts WHERE name=?',who)?.payload===body.data)return {}
+ return {error:'Another session has changed this workspace. Export a backup before reopening.'}
  }
  if(op==='users'&&level===4)return {rows:rows('SELECT name,role,worker,enabled FROM accounts ORDER BY name').map(([n,r,w,on])=>[n,roles[r],w,on])}
  if(op==='toggle'&&level===4&&name&&name!==who){

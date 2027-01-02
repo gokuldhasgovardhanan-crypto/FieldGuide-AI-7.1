@@ -1,0 +1,408 @@
+{
+  "train": 1930,
+  "temperature_fit": 84,
+  "threshold_validation": 84,
+  "locked_model_sha256": "cbe722b3ff8bc49955946f4969ade928ee1f511c28fd9fed9a7ddfae9e00991f",
+  "model_bytes": 260992,
+  "temperature": 0.35,
+  "threshold": 0.7750000000000002,
+  "margin": 0.55,
+  "preset_gate": {
+    "validation_precision": 0.95,
+    "min_accepted_any": 18,
+    "min_education_coverage": 0.25,
+    "max_unsupported_accepts": 0,
+    "test_precision": 0.9,
+    "min_test_education_coverage": 0.25
+  },
+  "validation_gate": true,
+  "temperature_fit_metrics": {
+    "n": 84,
+    "raw_accuracy": 0.9523809523809523,
+    "macro_f1": 0.9458874458874459,
+    "accepted": 42,
+    "coverage": 0.5,
+    "eligible_coverage": 0.875,
+    "accepted_precision": 0.9523809523809523,
+    "unsupported_false_accepts": 0,
+    "tests_false_accepts": 0,
+    "confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        24
+      ]
+    ],
+    "nll": 0.2150142617613547,
+    "brier": 0.10651144810223605
+  },
+  "validation": {
+    "n": 84,
+    "raw_accuracy": 0.9523809523809523,
+    "macro_f1": 0.9521553325901152,
+    "accepted": 42,
+    "coverage": 0.5,
+    "eligible_coverage": 0.875,
+    "accepted_precision": 1.0,
+    "unsupported_false_accepts": 0,
+    "tests_false_accepts": 0,
+    "confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        22
+      ]
+    ],
+    "nll": 0.15799270794418144,
+    "brier": 0.08365458247764573
+  },
+  "validation_uncalibrated_nll": 0.3916531653817258,
+  "holdout_sha256": "92c459d8c28b474e4396c3a592b21687e4ff40f597c3acc6862efc8b42893ea7",
+  "holdout": {
+    "n": 108,
+    "raw_accuracy": 0.7777777777777778,
+    "macro_f1": 0.7806384622814643,
+    "accepted": 53,
+    "coverage": 0.49074074074074076,
+    "eligible_coverage": 0.7222222222222222,
+    "accepted_precision": 0.8301886792452831,
+    "unsupported_false_accepts": 0,
+    "tests_false_accepts": 1,
+    "confusion": [
+      [
+        14,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        4,
+        13,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        4,
+        1,
+        11,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        15,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        15
+      ]
+    ],
+    "nll": 0.7447082355533574,
+    "brier": 0.3386113529883871
+  },
+  "per_language": {
+    "en": {
+      "n": 36,
+      "raw_accuracy": 0.7777777777777778,
+      "macro_f1": 0.7763014763014763,
+      "accepted": 17,
+      "coverage": 0.4722222222222222,
+      "eligible_coverage": 0.7083333333333334,
+      "accepted_precision": 0.8235294117647058,
+      "unsupported_false_accepts": 0,
+      "tests_false_accepts": 0,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ]
+      ],
+      "nll": 0.8658648693860899,
+      "brier": 0.3590964440210281
+    },
+    "mix": {
+      "n": 36,
+      "raw_accuracy": 0.7222222222222222,
+      "macro_f1": 0.7161324786324786,
+      "accepted": 18,
+      "coverage": 0.5,
+      "eligible_coverage": 0.7083333333333334,
+      "accepted_precision": 0.7777777777777778,
+      "unsupported_false_accepts": 0,
+      "tests_false_accepts": 1,
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ]
+      ],
+      "nll": 0.935671024978106,
+      "brier": 0.40869050906332566
+    },
+    "ta": {
+      "n": 36,
+      "raw_accuracy": 0.8333333333333334,
+      "macro_f1": 0.8393550893550894,
+      "accepted": 18,
+      "coverage": 0.5,
+      "eligible_coverage": 0.75,
+      "accepted_precision": 0.8888888888888888,
+      "unsupported_false_accepts": 0,
+      "tests_false_accepts": 0,
+      "confusion": [
+        [
+          5,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ]
+      ],
+      "nll": 0.4325888122958759,
+      "brier": 0.2480471058808077
+    }
+  },
+  "heuristic_baseline": 0.49074074074074076,
+  "test_gate": false,
+  "release_candidate": false,
+  "python_single_query_ms": {
+    "median": 0.596403,
+    "p95": 3.076637199999996
+  }
+}

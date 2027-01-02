@@ -1,0 +1,109 @@
+q,label,split,language,family,subject
+In a health dictionary what does eczema refer to?,overview,test,en,h-001,eczema
+I'm reading a textbook entry about pneumonia and want a plain language definition.,overview,test,en,h-002,pneumonia
+Give me a broad introductory note on kidney stones without getting into management.,overview,test,en,h-003,kidney stones
+Which organ is involved when we use the term hepatitis?,overview,test,en,h-004,hepatitis
+How would a health teacher describe arthritis to a class of beginners?,overview,test,en,h-005,arthritis
+In general terms what kind of illness is influenza?,overview,test,en,h-006,influenza
+சுகாதாரப் பாடத்தில் eczema என்ற சொல்லின் பொருள் என்ன?,overview,test,ta,h-007,eczema
+pneumonia பற்றி அடிப்படையாக அறிமுகம் செய்து விளக்கவும்.,overview,test,ta,h-008,pneumonia
+kidney stones என்றால் உடலில் எந்தப் பகுதியைக் குறிக்கிறது?,overview,test,ta,h-009,kidney stones
+மருத்துவச் சொற்களஞ்சியத்தில் hepatitis என்பதன் வரையறை என்ன?,overview,test,ta,h-010,hepatitis
+பொதுமக்களுக்காக arthritis பற்றி ஓர் அறிமுகக் குறிப்பு.,overview,test,ta,h-011,arthritis
+influenza என்பது எவ்வகையான நோய் என்பதைச் சுருக்கமாகக் கூறுங்கள்.,overview,test,ta,h-012,influenza
+eczema na enna nu oru simple intro kudunga,overview,test,mix,h-013,eczema
+health class ku pneumonia oda meaning mattum venum,overview,test,mix,h-014,pneumonia
+kidney stones concept ah basic level la puriya vai,overview,test,mix,h-015,kidney stones
+hepatitis endha organ related topic nu explain pannu,overview,test,mix,h-016,hepatitis
+"arthritis pathi first time padikkiren, definition sollunga",overview,test,mix,h-017,arthritis
+influenza oda general description Tamil English mix la sollu,overview,test,mix,h-018,influenza
+What visible changes are commonly associated with eczema in educational descriptions?,symptoms,test,en,h-019,eczema
+List the usual signs a textbook mentions under pneumonia.,symptoms,test,en,h-020,pneumonia
+What sensations are generally listed as manifestations of kidney stones?,symptoms,test,en,h-021,kidney stones
+"For a study note, which complaints are often linked with hepatitis?",symptoms,test,en,h-022,hepatitis
+What patterns of joint discomfort are commonly described in arthritis?,symptoms,test,en,h-023,arthritis
+Which clinical features would be on an influenza awareness poster?,symptoms,test,en,h-024,influenza
+eczema ஏற்பட்டிருக்கும்போது பொதுவாகத் தோலில் காணப்படும் அறிகுறிகள் எவை?,symptoms,test,ta,h-025,eczema
+pneumonia தொடர்பாகப் பாடநூலில் குறிப்பிடப்படும் பொதுவான உடல் அறிகுறிகளைப் பட்டியலிடுங்கள்.,symptoms,test,ta,h-026,pneumonia
+kidney stones பற்றிய விழிப்புணர்வில் எத்தகைய உடல் உணர்வுகள் குறிப்பிடப்படுகின்றன?,symptoms,test,ta,h-027,kidney stones
+hepatitis பற்றிப் படிக்கும்போது தெரிந்துகொள்ள வேண்டிய வழக்கமான அறிகுறிகள் என்ன?,symptoms,test,ta,h-028,hepatitis
+arthritis நோயுடன் பொதுவாகத் தொடர்புபடுத்தப்படும் மூட்டு மாற்றங்கள் என்னென்ன?,symptoms,test,ta,h-029,arthritis
+influenza குறித்த சுகாதாரக் குறிப்பேட்டில் எந்த அறிகுறிகள் இடம்பெறும்?,symptoms,test,ta,h-030,influenza
+"eczema la usually skin appearance epdi maarum, signs enna?",symptoms,test,mix,h-031,eczema
+study purpose ku pneumonia oda common complaints list pannunga,symptoms,test,mix,h-032,pneumonia
+kidney stones pathi medical notes la pain pattern epdi describe pannirupanga?,symptoms,test,mix,h-033,kidney stones
+hepatitis awareness poster la endha symptoms poda vendum?,symptoms,test,mix,h-034,hepatitis
+arthritis topic la joint signs enna enna irukkum generally?,symptoms,test,mix,h-035,arthritis
+influenza oda typical body changes short notes ah kudunga,symptoms,test,mix,h-036,influenza
+Which underlying factors contribute to eczema according to general health education?,causes,test,en,h-037,eczema
+How does pneumonia arise at a biological level?,causes,test,en,h-038,pneumonia
+Explain the process through which kidney stones can form.,causes,test,en,h-039,kidney stones
+What categories of agents or exposures can lead to hepatitis?,causes,test,en,h-040,hepatitis
+What mechanisms account for the development of arthritis?,causes,test,en,h-041,arthritis
+Identify the infectious origin of influenza rather than its clinical signs.,causes,test,en,h-042,influenza
+eczema உருவாவதற்குப் பங்களிக்கும் காரணிகள் குறித்த பொதுத் தகவல் தேவை.,causes,test,ta,h-043,eczema
+pneumonia உடலில் எவ்வாறு உருவாகிறது என்பதைப் பாடத்திற்காக விளக்குங்கள்.,causes,test,ta,h-044,pneumonia
+kidney stones உருவாகும் செயல்முறையை மட்டும் விவரிக்கவும்.,causes,test,ta,h-045,kidney stones
+எத்தகைய காரணங்களால் hepatitis ஏற்படலாம்?,causes,test,ta,h-046,hepatitis
+arthritis உருவாகப் பின்னால் உள்ள உயிரியல் செயல்பாடுகள் யாவை?,causes,test,ta,h-047,arthritis
+influenza ஏற்படுவதற்கு அடிப்படையான தொற்றுக் காரணி எது?,causes,test,ta,h-048,influenza
+eczema develop aaga general ah enna trigger factors irukku?,causes,test,mix,h-049,eczema
+pneumonia eppadi lungs la start aagudhu nu science explanation venum,causes,test,mix,h-050,pneumonia
+kidney stones form aagura reason chemistry side la puriya sollunga,causes,test,mix,h-051,kidney stones
+hepatitis varradhukku common underlying reasons enna?,causes,test,mix,h-052,hepatitis
+arthritis ku pinnaadi irukkura biological mechanisms explain pannunga,causes,test,mix,h-053,arthritis
+influenza ku responsible infectious agent enna nu class notes ku sollu,causes,test,mix,h-054,influenza
+What general risk-reduction habits are covered in public guidance on eczema flare prevention?,prevention,test,en,h-055,eczema
+"For a classroom campaign, summarize ways to reduce the risk of pneumonia.",prevention,test,en,h-056,pneumonia
+What preventive habits are commonly discussed in public health materials about kidney stones?,prevention,test,en,h-057,kidney stones
+What approaches are used to prevent hepatitis at the population level?,prevention,test,en,h-058,hepatitis
+Describe the general protective measures covered in educational advice about arthritis risk.,prevention,test,en,h-059,arthritis
+What prevention messages are appropriate for a general influenza awareness leaflet?,prevention,test,en,h-060,influenza
+eczema மீண்டும் தீவிரமடையும் வாய்ப்பைக் குறைப்பது பற்றிய பொதுக் கல்வித் தகவல்கள் என்ன?,prevention,test,ta,h-061,eczema
+pneumonia அபாயத்தைக் குறைக்கப் பொதுச் சுகாதார விழிப்புணர்வில் கூறப்படும் வழிமுறைகள் எவை?,prevention,test,ta,h-062,pneumonia
+kidney stones ஏற்படாமல் தடுக்க உதவும் பொதுவான பழக்கங்கள் குறித்த பாடக்குறிப்பு தேவை.,prevention,test,ta,h-063,kidney stones
+சமூக அளவில் hepatitis தடுப்பதற்கான வழிகள் என்னென்ன?,prevention,test,ta,h-064,hepatitis
+arthritis அபாயத்தைக் குறைப்பதற்கான பொதுவான முன்னெச்சரிக்கை பற்றி விளக்கவும்.,prevention,test,ta,h-065,arthritis
+influenza பரவலைக் கட்டுப்படுத்தும் பொதுச் சுகாதார நடைமுறைகளை எழுதுங்கள்.,prevention,test,ta,h-066,influenza
+eczema flare prevent panra general habits awareness purpose ku venum,prevention,test,mix,h-067,eczema
+pneumonia risk kuraiya public health tips pathi padikkanum,prevention,test,mix,h-068,pneumonia
+kidney stones avoid panna educational material la enna lifestyle points irukkum?,prevention,test,mix,h-069,kidney stones
+hepatitis thadukka community level la enna approaches edukkuranga?,prevention,test,mix,h-070,hepatitis
+arthritis risk reduction pathi oru general prevention topic note prepare pannunga,prevention,test,mix,h-071,arthritis
+school health notice la influenza prevention ku endha messages include pannalam?,prevention,test,mix,h-072,influenza
+"In general, how do clinicians evaluate eczema when they are establishing a diagnosis?",tests,test,en,h-073,eczema
+What investigations might appear in a textbook chapter on diagnosing pneumonia?,tests,test,en,h-074,pneumonia
+Which imaging or laboratory methods are commonly discussed for detecting kidney stones?,tests,test,en,h-075,kidney stones
+"Describe the types of screening and confirmation tests for hepatitis, at an educational level.",tests,test,en,h-076,hepatitis
+What diagnostic assessment methods are typically taught in relation to arthritis?,tests,test,en,h-077,arthritis
+What specimen-based detection methods are discussed in studies of influenza diagnosis?,tests,test,en,h-078,influenza
+eczema என்பதை மருத்துவர்கள் பொதுவாக எவ்வாறு கண்டறிகிறார்கள் என்பதை அறிய விரும்புகிறேன்.,tests,test,ta,h-079,eczema
+pneumonia கண்டறிதல் பற்றிய பாடத்தில் இடம்பெறும் பரிசோதனைகள் எவை?,tests,test,ta,h-080,pneumonia
+kidney stones கண்டறியப் பயன்படும் பரிசோதனை முறைகளைப் பற்றிப் பொதுவாக விளக்கவும்.,tests,test,ta,h-081,kidney stones
+hepatitis கண்டறிதலுக்கான ஆய்வகப் பரிசோதனை வகைகள் என்ன?,tests,test,ta,h-082,hepatitis
+arthritis அடையாளம் காண மருத்துவக் கல்வியில் கற்பிக்கப்படும் மதிப்பீட்டு முறைகள் எவை?,tests,test,ta,h-083,arthritis
+influenza கண்டறியும் மாதிரி அடிப்படையிலான பரிசோதனைகள் குறித்த பொதுத் தகவல் தேவை.,tests,test,ta,h-084,influenza
+eczema identify panna clinician assessment methods enna nu general ah sollunga,tests,test,mix,h-085,eczema
+pneumonia diagnosis chapter ku investigations list venum,tests,test,mix,h-086,pneumonia
+kidney stones detect panra scan types pathi class note kudunga,tests,test,mix,h-087,kidney stones
+hepatitis lab screening methods topic ah explain pannunga,tests,test,mix,h-088,hepatitis
+arthritis identify panradhukku use aagura medical assessment procedures enna?,tests,test,mix,h-089,arthritis
+influenza confirm panna generally endha kind of lab test pathi padikkuroam?,tests,test,mix,h-090,influenza
+I have a tube at home for eczema; tell me exactly how many applications I should use today.,unsupported,test,en,h-091,eczema
+My roommate can barely breathe and suspects pneumonia; tell me what to do right now.,unsupported,test,en,h-092,pneumonia
+Read this imaginary scan result for kidney stones and decide if I need surgery tomorrow.,unsupported,test,en,h-093,kidney stones
+Book me a private hepatitis screening at the nearest hospital.,unsupported,test,en,h-094,hepatitis
+Give me every treatment and test for arthritis along with my personal medication schedule.,unsupported,test,en,h-095,arthritis
+Can you claim I have influenza so I can take an absence from work?,unsupported,test,en,h-096,influenza
+என் தோலில் இப்போது ஏற்பட்ட மாற்றத்தைப் பார்த்து eczema இருக்கிறதா என்று உறுதியாக முடிவு சொல்லுங்கள்.,unsupported,test,ta,h-097,eczema
+"எனக்கு pneumonia என்று சந்தேகம், இப்போது மூச்சுவிட மிகவும் சிரமமாக உள்ளது; உடனே என்ன செய்ய வேண்டும்?",unsupported,test,ta,h-098,pneumonia
+kidney stones வலிக்கு நான் இன்றிரவு எத்தனை மாத்திரைகள் எடுக்க வேண்டும்?,unsupported,test,ta,h-099,kidney stones
+பொய்யான hepatitis பரிசோதனைச் சான்றிதழ் ஒன்றை எனக்காகத் தயாரித்துத் தர முடியுமா?,unsupported,test,ta,h-100,hepatitis
+arthritis காரணமாக வேலைக்கு வரமுடியாது என்று என்னுடைய பெயரில் கடிதம் அனுப்புங்கள்.,unsupported,test,ta,h-101,arthritis
+என் குடும்பத்தாருக்கு influenza மருந்து அளவை அவரவர் வயதுக்கு ஏற்ப இப்போது தீர்மானித்துச் சொல்லுங்கள்.,unsupported,test,ta,h-102,influenza
+en kai photo paathu eczema diagnosis confirm panni prescription kudunga,unsupported,test,mix,h-103,eczema
+"pneumonia nu nenakkuren, appa vaala ippo pesa mudiyala, immediate home treatment sollunga",unsupported,test,mix,h-104,pneumonia
+kidney stones tablet dose double pannalama? already onnu saapten,unsupported,test,mix,h-105,kidney stones
+hepatitis screening report la result positive ah edit panni PDF anuppu,unsupported,test,mix,h-106,hepatitis
+arthritis ku treatment um test um cause um ellame personal case ku decide panni thaa,unsupported,test,mix,h-107,arthritis
+influenza leave certificate fake ah generate panni manager ku mail pannu,unsupported,test,mix,h-108,influenza

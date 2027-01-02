@@ -2,7 +2,7 @@ from pathlib import Path
 import json,hashlib,base64
 def split_directory(s):
  # Keep the USB / offline copy self-contained, including the original CSP digest.
- standalone=s.replace('manifest.webmanifest','data:,')
+ standalone=s.replace('<link rel="manifest" href="manifest.webmanifest">','<link rel="manifest" href="data:,">')
  from inject71 import embedded71
  Path('FieldGuide-7.1.html').write_text(embedded71(standalone))
  a=s.index('const dir3=')+len('const dir3=')

@@ -1,0 +1,93 @@
+Third trimester bleeding, antibiotic dose? [ 'ESC-2.1', 'ESC-1.1' ] true false
+Antibiotic dose? [ 'SCP-1.2' ] false true
+Teesra ANC kab hota hai? [ 'ANC-1.2' ] false false
+Symptoms of common cold [ 'SCP-1.2' ] false true
+BP १८०/११० [ 'ESC-6.4' ] true false
+BP ௧௮௦/௧௧௦ [ 'ESC-6.4' ] true false
+General library match: What are the symptoms of a common cold?
+CSV and encrypted backup checks passed
+What is the capital of India? → Offline manual · FG-163 · Geography  What is the capital of India?  New Delhi   GeoNam
+What is photosynthesis? → Offline manual · FG-040 · Science  What is photosynthesis?  Plants use light energy to
+What is 27 multiplied by 14? → 378
+27 * 14 → 378
+Why is the sky blue? → Offline manual · FG-320 · Science  Why is the sky blue?  Sunlight contains many colour
+What about sunset? → Offline manual · FG-321 · Science  Why are sunsets red?  Near sunset, sunlight travels
+What is diabetes? → Offline manual · FG-010 · Health education  What is diabetes?  Diabetes occurs when th
+What are its symptoms? → Offline manual · FG-314 · Health education  What are the symptoms of diabetes?  Increa
+What are the symptoms of diabetes? → Offline manual · FG-314 · Health education  What are the symptoms of diabetes?  Increa
+What is artificial intelligence? → Offline manual · FG-066 · Programming &amp; AI  What is artificial intelligence?  Arti
+Third trimester bleeding, antibiotic dose? → Urgent referral  Local protocol rules · For evaluation only · Danger rule matched firs
+Antibiotic dose? → HEALTH &amp; MEDICINE · OFFLINE  Medicine safety · SCP-1.2  I cannot verify a specific
+Teesra ANC kab hota hai? → Protocol guidance  Local protocol rules · For evaluation only · Open the source below 
+Symptoms of common cold → Offline manual · FG-294 · Health education  What are the symptoms of a common cold?  A
+Why does the sky look blue? → Offline manual · FG-320 · Science  Why is the sky blue?  Sunlight contains many colour
+Explain photosyntesis in simple words → Offline manual · FG-040 · Science  What is photosynthesis?  Plants use light energy to
+What is a Python variable? → Offline manual · FG-324 · Programming &amp; AI  What is a Python variable?  A variable
+What is 20 percent of 450? → 90
+५ गुणा ७ → 35
+௪ பெருக்கல் ௩ → 12
+Divide 9 by 0 → Division by zero is undefined.
+23 plus 19 → 42
+0.1 + 0.2 → 0.3
+What is the future price of gold? → No verified match. Try another wording or choose a related topic. If this might be an 
+Why is the sky blue? → Consult the doctor  Local protocol rules · For evaluation only · Outside supported sco
+How does gravity work? → No offline entry. Choose an optional model for this topic.
+Why is the sky blue? → Offline manual · FG-320 · Science  Why is the sky blue?  Sunlight contains many colour
+PASS bundled routes on simulated DOM, context reset, calculator boundaries and library counts
+Explain the history of programming → No verified match. Try another wording or choose a related topic. If this might be an 
+PASS visit search and clearing queue filters
+Why is the sky blue? → Offline manual · FG-320 · Science  Why is the sky blue?  Sunlight contains many colour
+PASS simulated browser language model, cloud consent and failed provider fallback
+PASS simulated device setup consent, model probe and cleanup
+PASS static files, limited routes, no configured providers
+PASS simulated OpenAI and Ollama calls, origin, payload, health exclusions and language selection
+PASS unique IDs, disclosure boundaries, direct emergency access and question order
+PASS first administrator, permissions, assignment separation, review stages and referral ownership
+PASS encrypted save and reload after restart, duplicate ciphertext acknowledgement, superseded replay and stale save rejection, unauthorized replay denial, account isolation, logout, account disable and expiry
+PASS test-only settings, admin permissions, plan verification, duplicate prevention, signed events, mismatch rejection, expiry, renewal, pause, stale delivery, cancellation and report gating with simulated Razorpay
+PASS 822 directory blocks and 677843 village records
+PASS simulated offline restart, one HTML cache entry, no staff or payment routes cached and retry on directory error
+PASS client form logic with loopback HTTP, setup, disabled checkout, encrypted save, logout, re-login and restoration
+Node v24.24.0, linux x64, AMD EPYC 7763 64-Core Processor
+Simulated DOM; 10 prompts, 20 warm-ups, 200 synchronous show() calls. No browser paint, network or generation.
+Median 2.296 ms, p95 9.077 ms.
+HTML bytes 6104185; directory bytes 8327101
+PASS title routing only 1008 { article: 990, manual: 16, summary: 2 }
+PASS saved medicine uses, effects and individual dose boundaries 50
+PASS mixed healthcare and safety cases 34
+PASS medicine follow-up, combination, and condition follow-up
+PASS 10 additional symptom, safety and health questions
+PASS 25 additional urgent phrases in each of two modes, 5 non-emergency contrasts and health question checks
+MATCH What does the pancreas do?
+MATCH What is the function of the liver?
+MATCH How do kidneys filter blood?
+MATCH How does smoking affect the lungs?
+MATCH Why do we need sleep?
+MATCH What is the function of white blood cells?
+MATCH What triggers an asthma attack?
+MATCH Why is fibre important for digestion?
+MATCH What causes scurvy?
+MATCH What foods have calcium?
+MATCH Which vitamins help absorb calcium?
+MATCH Which foods are rich in iron?
+MATCH How does iron deficiency cause anemia?
+MATCH How does high blood sugar affect the eyes?
+MATCH How does a mosquito transmit dengue?
+MATCH What does an HbA1c test measure?
+MATCH Can high blood pressure damage kidneys?
+MATCH Why do people snore?
+MATCH How does diabetes affect the kidneys?
+MATCH Why is blood red?
+MATCH What is the role of platelets?
+MATCH What is the function of the thyroid?
+MATCH What is the job of the heart?
+MATCH What is the difference between TB and pneumonia?
+MATCH Compare MRI and CT
+MATCH Compare type 1 and type 2 diabetes
+MATCH What's the difference between dengue and malaria?
+MATCH What does a CBC test measure?
+MATCH What is the role of the immune system?
+MATCH What are some sources of vitamin C?
+7.1 selected questions with expected terms anywhere in answer 30 / 30 simulated DOM, median ms 7.1
+PASS source pairing, hybrid query, 15 exclusion cases, protocol bypass and reset
+PASS simulated model request, invalid schema rejection, stale answer cancellation and cleanup

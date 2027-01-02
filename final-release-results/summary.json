@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "label": "build",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "build.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 6.14,
+    "log": "01.log"
+  },
+  {
+    "id": 2,
+    "label": "full legacy non-browser and server suite",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "verify.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 31.33,
+    "log": "02.log"
+  },
+  {
+    "id": 3,
+    "label": "new safety regression",
+    "command": [
+      "node",
+      "test-readiness72.cjs"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 0.72,
+    "log": "03.log"
+  },
+  {
+    "id": 4,
+    "label": "ASHA geography and permissions",
+    "command": [
+      "node",
+      "test-asha72.cjs"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 0.09,
+    "log": "04.log"
+  },
+  {
+    "id": 5,
+    "label": "ML74 Python/JS parity",
+    "command": [
+      "node",
+      "test-ml74-parity.cjs"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 0.33,
+    "log": "05.log"
+  },
+  {
+    "id": 6,
+    "label": "ML74 actual app entrypoint",
+    "command": [
+      "node",
+      "test-ml74-app.cjs"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 0.65,
+    "log": "06.log"
+  },
+  {
+    "id": 7,
+    "label": "cache revision, failure and integrity",
+    "command": [
+      "node",
+      "test-final-cache.cjs"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 0.26,
+    "log": "07.log"
+  },
+  {
+    "id": 8,
+    "label": "village workflow Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-village.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 5.86,
+    "log": "08.log"
+  },
+  {
+    "id": 9,
+    "label": "clinical source flow Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-care-browser.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 7.24,
+    "log": "09.log"
+  },
+  {
+    "id": 10,
+    "label": "nearby directory Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-nearby.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 13.31,
+    "log": "10.log"
+  },
+  {
+    "id": 11,
+    "label": "ML70 retrieval Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-70-browser.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 18.07,
+    "log": "11.log"
+  },
+  {
+    "id": 12,
+    "label": "facility provider error matrix Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-71.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 36.36,
+    "log": "12.log"
+  },
+  {
+    "id": 13,
+    "label": "readiness emergency/privacy Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-readiness72-browser.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 10.15,
+    "log": "13.log"
+  },
+  {
+    "id": 14,
+    "label": "ASHA roster and location Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-asha72-browser.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 4.94,
+    "log": "14.log"
+  },
+  {
+    "id": 15,
+    "label": "ML74 online/offline Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-ml74-browser.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 9.26,
+    "log": "15.log"
+  },
+  {
+    "id": 16,
+    "label": "weak/strong/offline installed warm network",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-ml74-network.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 10.05,
+    "log": "16.log"
+  },
+  {
+    "id": 17,
+    "label": "first install/eviction/cache repair Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-final-cache.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 12.72,
+    "log": "17.log"
+  },
+  {
+    "id": 18,
+    "label": "accessibility and responsive keyboard Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-final-accessibility.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 10.07,
+    "log": "18.log"
+  },
+  {
+    "id": 19,
+    "label": "encrypted staff login/conflict/restart Chromium",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "test-staff-browser.py"
+    ],
+    "exit_code": 0,
+    "elapsed_sec": 18.89,
+    "log": "19.log"
+  }
+]

@@ -1,0 +1,3 @@
+PASS real browser setup/sign-in, lost response exact-ciphertext replay, bookmark save
+PASS real browser reload, multi-session conflict blocked, failed session stops writing; current session can save
+PASS real local server restart, encrypted bookmark recovery, conflict changes excluded and sign-out
